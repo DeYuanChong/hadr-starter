@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:45:02.001Z",
+  "generatedAt": "2026-11-30T22:56:53.286Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -13,42 +13,35 @@
     {
       "feed": "gdacs",
       "status": "live",
-      "detail": "5 in-scope record(s)"
+      "detail": "2 in-scope record(s)"
     },
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "167 in-scope event(s)"
+      "detail": "170 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
-      "status": "live",
-      "detail": "live RSS"
+      "status": "fixture",
+      "detail": "live unavailable (HTTP 406 Not Acceptable); fixture"
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-11-30T00:53:01.724Z",
+    "priorRunAt": "2026-11-30T09:45:02.001Z",
     "changes": [
       {
         "kind": "deleted",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn",
-        "title": "Indonesia: Drought - Sep 2026",
-        "hazardType": "OTHER",
+        "storyId": "1104253",
+        "title": "Flood in Indonesia",
+        "hazardType": "FL",
         "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
       },
       {
         "kind": "new",
-        "storyId": "1104306",
-        "title": "Flood in Vietnam",
-        "hazardType": "FL",
-        "detail": "new green-tier story"
-      },
-      {
-        "kind": "new",
-        "storyId": "1104253",
-        "title": "Flood in Indonesia",
-        "hazardType": "FL",
-        "detail": "new green-tier story"
+        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr",
+        "title": "Myanmar: Floods - Jun 2026 (fixture)",
+        "hazardType": "OTHER",
+        "detail": "new no alert-tier story"
       }
     ]
   },
@@ -69,7 +62,7 @@
       "triageSeverity": "green",
       "suppressed": false,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "1104306"
       ],
@@ -115,116 +108,6 @@
       ],
       "supplementary": [],
       "imagery": null
-    },
-    {
-      "id": "us6000ue8i",
-      "hazardType": "EQ",
-      "title": "Earthquake in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": 2.734,
-      "lon": 126.851,
-      "timeUtc": "Sun, 29 Nov 2026 01:30:50 GMT",
-      "mag": 5.4,
-      "gdacsAlert": "Green",
-      "pagerAlert": "green",
-      "triageSeverity": "green",
-      "suppressed": true,
-      "reconciled": true,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ue8i",
-        "1579858"
-      ],
-      "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1579858&episodeid=1749381&eventtype=EQ"
-        },
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000ue8e",
-      "hazardType": "EQ",
-      "title": "Earthquake in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": 2.8097,
-      "lon": 126.9891,
-      "timeUtc": "Sun, 29 Nov 2026 01:04:20 GMT",
-      "mag": 4.5,
-      "gdacsAlert": "Green",
-      "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": true,
-      "reconciled": true,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ue8e",
-        "1579856"
-      ],
-      "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1579856&episodeid=1749377&eventtype=EQ"
-        },
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8e"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "1104253",
-      "hazardType": "FL",
-      "title": "Flood in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": 4.3685,
-      "lon": 97.0253,
-      "timeUtc": "2026-10-24T01:00:00",
-      "mag": null,
-      "gdacsAlert": "Green",
-      "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": false,
-      "reconciled": false,
-      "state": "new",
-      "aliases": [
-        "1104253"
-      ],
-      "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=6&eventtype=FL"
-        }
-      ],
-      "supplementary": [
-        {
-          "title": "Indonesia: Drought - Sep 2026",
-          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
-        },
-        {
-          "title": "Indonesia: Earthquake - Aug 2026",
-          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
-        }
-      ],
-      "imagery": {
-        "imageDate": "2026-10-24",
-        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=96.2753,3.6185,97.7753,5.1185&t=2026-10-24",
-        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
-      }
     },
     {
       "id": "us6000ueb2",
@@ -308,6 +191,60 @@
       "imagery": null
     },
     {
+      "id": "us6000ue8i",
+      "hazardType": "EQ",
+      "title": "170 km NW of Tobelo, Indonesia",
+      "countries": [],
+      "lat": 2.734,
+      "lon": 126.851,
+      "timeUtc": "Sun, 29 Nov 2026 01:30:50 GMT",
+      "mag": 5.4,
+      "gdacsAlert": null,
+      "pagerAlert": "green",
+      "triageSeverity": "green",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "revised",
+      "aliases": [
+        "us6000ue8i"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "us6000ue8e",
+      "hazardType": "EQ",
+      "title": "164 km NW of Tobelo, Indonesia",
+      "countries": [],
+      "lat": 2.8097,
+      "lon": 126.9891,
+      "timeUtc": "Sun, 29 Nov 2026 01:04:20 GMT",
+      "mag": 4.5,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "de-escalated",
+      "aliases": [
+        "us6000ue8e"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8e"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us6000ue77",
       "hazardType": "EQ",
       "title": "191 km NW of Tobelo, Indonesia",
@@ -348,7 +285,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us6000ue76"
       ],
@@ -375,7 +312,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us6000ue72"
       ],
@@ -402,7 +339,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us6000ue6v"
       ],
@@ -429,7 +366,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us6000ue3f"
       ],
@@ -456,7 +393,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us6000ue2z"
       ],
@@ -483,7 +420,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us6000ue1d"
       ],
@@ -510,7 +447,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us6000ue1b"
       ],
@@ -1648,7 +1585,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000udg5"
       ],
@@ -2447,6 +2384,33 @@
       "imagery": null
     },
     {
+      "id": "us7000txvi",
+      "hazardType": "EQ",
+      "title": "43 km ENE of Labuan Lombok, Indonesia",
+      "countries": [],
+      "lat": -8.2849,
+      "lon": 116.9941,
+      "timeUtc": "Thu, 12 Nov 2026 19:14:40 GMT",
+      "mag": 4.7,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us7000txvi"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txvi"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us7000txtd",
       "hazardType": "EQ",
       "title": "119 km ESE of Bitung, Indonesia",
@@ -2933,6 +2897,33 @@
       "imagery": null
     },
     {
+      "id": "us7000tz0x",
+      "hazardType": "EQ",
+      "title": "175 km E of Masohi, Indonesia",
+      "countries": [],
+      "lat": -3.0153,
+      "lon": 130.5261,
+      "timeUtc": "Mon, 09 Nov 2026 20:04:16 GMT",
+      "mag": 4,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us7000tz0x"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz0x"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us7000tx4r",
       "hazardType": "EQ",
       "title": "160 km E of Masohi, Indonesia",
@@ -3149,6 +3140,33 @@
       "imagery": null
     },
     {
+      "id": "us7000tylt",
+      "hazardType": "EQ",
+      "title": "264 km WNW of Gorontalo, Indonesia",
+      "countries": [],
+      "lat": 1.3192,
+      "lon": 120.82,
+      "timeUtc": "Sun, 08 Nov 2026 19:06:52 GMT",
+      "mag": 4.1,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us7000tylt"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tylt"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us7000twyd",
       "hazardType": "EQ",
       "title": "124 km NE of Tobelo, Indonesia",
@@ -3232,10 +3250,10 @@
     {
       "id": "us7000twu1",
       "hazardType": "EQ",
-      "title": "43 km ESE of Ambon, Indonesia",
+      "title": "47 km ESE of Ambon, Indonesia",
       "countries": [],
-      "lat": -3.905,
-      "lon": 128.5121,
+      "lat": -3.8821,
+      "lon": 128.5655,
       "timeUtc": "Sat, 07 Nov 2026 20:55:38 GMT",
       "mag": 4.7,
       "gdacsAlert": null,
@@ -3486,7 +3504,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "revised",
+      "state": "unchanged",
       "aliases": [
         "us7000twf2"
       ],
@@ -4661,43 +4679,9 @@
       "imagery": null
     },
     {
-      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl",
+      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr",
       "hazardType": "OTHER",
-      "title": "Philippines: Floods - Aug 2026",
-      "countries": [
-        "Philippines"
-      ],
-      "lat": null,
-      "lon": null,
-      "timeUtc": null,
-      "mag": null,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": false,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl"
-      ],
-      "sources": [
-        {
-          "feed": "reliefweb",
-          "url": "https://reliefweb.int/disaster/fl-2026-000169-phl"
-        }
-      ],
-      "supplementary": [
-        {
-          "title": "Philippines: Floods - Aug 2026",
-          "url": "https://reliefweb.int/disaster/fl-2026-000169-phl"
-        }
-      ],
-      "imagery": null
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr",
-      "hazardType": "OTHER",
-      "title": "Myanmar: Floods - Jul 2026",
+      "title": "Myanmar: Floods - Jun 2026 (fixture)",
       "countries": [
         "Myanmar"
       ],
@@ -4710,20 +4694,20 @@
       "triageSeverity": "none",
       "suppressed": false,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "new",
       "aliases": [
-        "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr"
+        "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr"
       ],
       "sources": [
         {
           "feed": "reliefweb",
-          "url": "https://reliefweb.int/disaster/fl-2026-000141-mmr"
+          "url": "https://reliefweb.int/disaster/fl-2026-000104-mmr"
         }
       ],
       "supplementary": [
         {
-          "title": "Myanmar: Floods - Jul 2026",
-          "url": "https://reliefweb.int/disaster/fl-2026-000141-mmr"
+          "title": "Myanmar: Floods - Jun 2026 (fixture)",
+          "url": "https://reliefweb.int/disaster/fl-2026-000104-mmr"
         }
       ],
       "imagery": null
