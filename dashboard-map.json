@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:44:52.051Z",
+  "generatedAt": "2026-11-30T00:53:01.724Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -18,7 +18,7 @@
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "172 in-scope event(s)"
+      "detail": "166 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,7 +27,7 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-11-29T10:11:16.391Z",
+    "priorRunAt": "2026-11-29T18:44:52.051Z",
     "changes": []
   },
   "stories": [
@@ -47,7 +47,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": true,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000uebr",
         "1579960"
@@ -385,7 +385,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000ueb2"
       ],
@@ -3105,6 +3105,33 @@
       "imagery": null
     },
     {
+      "id": "us7000twuy",
+      "hazardType": "EQ",
+      "title": "183 km WNW of Abepura, Indonesia",
+      "countries": [],
+      "lat": -2.1921,
+      "lon": 139.0278,
+      "timeUtc": "Sun, 08 Nov 2026 00:43:49 GMT",
+      "mag": 4.5,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us7000twuy"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twuy"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us7000twur",
       "hazardType": "EQ",
       "title": "48 km W of Gadung, Philippines",
@@ -3396,6 +3423,33 @@
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twf2"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "us7000ty1e",
+      "hazardType": "EQ",
+      "title": "29 km WSW of Pyay, Burma (Myanmar)",
+      "countries": [],
+      "lat": 18.7362,
+      "lon": 94.9603,
+      "timeUtc": "Fri, 06 Nov 2026 01:14:41 GMT",
+      "mag": 4.3,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us7000ty1e"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty1e"
         }
       ],
       "supplementary": [],
@@ -4530,222 +4584,6 @@
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx5d"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000twmc",
-      "hazardType": "EQ",
-      "title": "202 km NE of Lospalos, Timor Leste",
-      "countries": [],
-      "lat": -7.326,
-      "lon": 128.3903,
-      "timeUtc": "Fri, 30 Oct 2026 20:20:30 GMT",
-      "mag": 4.1,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000twmc"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twmc"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000twmb",
-      "hazardType": "EQ",
-      "title": "40 km SW of Cilacap, Indonesia",
-      "countries": [],
-      "lat": -8.0024,
-      "lon": 108.7718,
-      "timeUtc": "Fri, 30 Oct 2026 20:17:54 GMT",
-      "mag": 4.2,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000twmb"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twmb"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000twm9",
-      "hazardType": "EQ",
-      "title": "125 km SSE of Sarangani, Philippines",
-      "countries": [],
-      "lat": 4.3067,
-      "lon": 125.7644,
-      "timeUtc": "Fri, 30 Oct 2026 18:53:02 GMT",
-      "mag": 4.4,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000twm9"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twm9"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000twm7",
-      "hazardType": "EQ",
-      "title": "90 km ENE of Barcelona, Philippines",
-      "countries": [],
-      "lat": 8.3329,
-      "lon": 127.2392,
-      "timeUtc": "Fri, 30 Oct 2026 18:34:29 GMT",
-      "mag": 4.2,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000twm7"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twm7"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tub8",
-      "hazardType": "EQ",
-      "title": "6 km NE of Tago, Philippines",
-      "countries": [],
-      "lat": 9.0627,
-      "lon": 126.2686,
-      "timeUtc": "Fri, 30 Oct 2026 17:06:26 GMT",
-      "mag": 4.6,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tub8"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tub8"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tu97",
-      "hazardType": "EQ",
-      "title": "269 km NNE of Lospalos, Timor Leste",
-      "countries": [],
-      "lat": -6.4925,
-      "lon": 128.348,
-      "timeUtc": "Fri, 30 Oct 2026 16:54:42 GMT",
-      "mag": 4.2,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tu97"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tu97"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tu7k",
-      "hazardType": "EQ",
-      "title": "108 km ENE of Barcelona, Philippines",
-      "countries": [],
-      "lat": 8.3984,
-      "lon": 127.3922,
-      "timeUtc": "Fri, 30 Oct 2026 10:24:11 GMT",
-      "mag": 4.5,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tu7k"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tu7k"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000twlq",
-      "hazardType": "EQ",
-      "title": "59 km SSW of Sarangani, Philippines",
-      "countries": [],
-      "lat": 4.8905,
-      "lon": 125.3139,
-      "timeUtc": "Fri, 30 Oct 2026 06:40:17 GMT",
-      "mag": 4.2,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000twlq"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twlq"
         }
       ],
       "supplementary": [],
