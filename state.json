@@ -1,21 +1,45 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-01T11:42:04.461Z",
+  "lastRunAt": "2026-12-02T09:30:13.682Z",
   "cursors": {
     "gdacs": {
-      "lastSuccessAt": "2026-12-01T11:42:04.461Z",
-      "watermark": "2026-12-01T10:39:31"
+      "lastSuccessAt": "2026-12-02T09:30:13.682Z",
+      "watermark": "2026-12-02T09:12:13"
     },
     "usgs": {
-      "lastSuccessAt": "2026-12-01T11:42:04.461Z",
-      "watermark": "2026-12-01T11:21:50.928Z"
+      "lastSuccessAt": "2026-12-02T09:30:13.682Z",
+      "watermark": "2026-12-02T08:33:58.040Z"
     },
     "reliefweb": {
-      "lastSuccessAt": "2026-12-01T11:42:04.461Z",
+      "lastSuccessAt": "2026-12-02T09:30:13.682Z",
       "watermark": null
     }
   },
   "stories": {
+    "1104253": {
+      "id": "1104253",
+      "aliases": [
+        "1104253"
+      ],
+      "hazardType": "FL",
+      "title": "Flood in Indonesia",
+      "tier": "green",
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "mag": null,
+      "countries": [
+        "Indonesia"
+      ],
+      "feeds": [
+        "gdacs"
+      ],
+      "eventTimeMs": 1792803600000,
+      "hadSupplementary": true,
+      "everReported": true,
+      "state": "new",
+      "firstSeenAt": "2026-12-02T09:30:13.682Z",
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
+    },
     "1104297": {
       "id": "1104297",
       "aliases": [
@@ -36,9 +60,9 @@
       "eventTimeMs": 1795309200000,
       "hadSupplementary": false,
       "everReported": true,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-01T11:42:04.461Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "1104306": {
       "id": "1104306",
@@ -60,9 +84,59 @@
       "eventTimeMs": 1795741200000,
       "hadSupplementary": false,
       "everReported": true,
-      "state": "unchanged",
+      "state": "deleted",
       "firstSeenAt": "2026-11-30T09:45:02.001Z",
       "lastSeenAt": "2026-12-01T11:42:04.461Z"
+    },
+    "1104312": {
+      "id": "1104312",
+      "aliases": [
+        "1104312"
+      ],
+      "hazardType": "FL",
+      "title": "Flood in Philippines",
+      "tier": "green",
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "mag": null,
+      "countries": [
+        "Philippines"
+      ],
+      "feeds": [
+        "gdacs"
+      ],
+      "eventTimeMs": 1795914000000,
+      "hadSupplementary": true,
+      "everReported": true,
+      "state": "new",
+      "firstSeenAt": "2026-12-02T09:30:13.682Z",
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
+    },
+    "us6000uetj": {
+      "id": "us6000uetj",
+      "aliases": [
+        "us6000uetj",
+        "1580365"
+      ],
+      "hazardType": "EQ",
+      "title": "Earthquake in Indonesia",
+      "tier": "green",
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "mag": 4.8,
+      "countries": [
+        "Indonesia"
+      ],
+      "feeds": [
+        "gdacs",
+        "usgs"
+      ],
+      "eventTimeMs": 1796127097000,
+      "hadSupplementary": false,
+      "everReported": false,
+      "state": "new",
+      "firstSeenAt": "2026-12-02T09:30:13.682Z",
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ues2": {
       "id": "us6000ues2",
@@ -86,9 +160,31 @@
       "eventTimeMs": 1796109646000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-01T11:42:04.461Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
+    },
+    "us6000uexn": {
+      "id": "us6000uexn",
+      "aliases": [
+        "us6000uexn"
+      ],
+      "hazardType": "EQ",
+      "title": "250 km NE of Lospalos, Timor Leste",
+      "tier": "none",
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "mag": 4.2,
+      "countries": [],
+      "feeds": [
+        "usgs"
+      ],
+      "eventTimeMs": 1796165809000,
+      "hadSupplementary": false,
+      "everReported": false,
+      "state": "new",
+      "firstSeenAt": "2026-12-02T09:30:13.682Z",
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000uebr": {
       "id": "us6000uebr",
@@ -108,9 +204,9 @@
       "eventTimeMs": 1795965542000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "firstSeenAt": "2026-11-29T18:44:52.051Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ueb2": {
       "id": "us6000ueb2",
@@ -132,7 +228,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T18:44:52.051Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue9f": {
       "id": "us6000ue9f",
@@ -154,7 +250,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T10:11:16.391Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue97": {
       "id": "us6000ue97",
@@ -176,7 +272,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T10:11:16.391Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue8i": {
       "id": "us6000ue8i",
@@ -198,7 +294,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue8e": {
       "id": "us6000ue8e",
@@ -220,7 +316,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue77": {
       "id": "us6000ue77",
@@ -242,7 +338,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue76": {
       "id": "us6000ue76",
@@ -264,7 +360,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue72": {
       "id": "us6000ue72",
@@ -286,7 +382,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue6v": {
       "id": "us6000ue6v",
@@ -308,7 +404,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T21:02:43.902Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue3f": {
       "id": "us6000ue3f",
@@ -330,7 +426,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T13:16:37.648Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue2z": {
       "id": "us6000ue2z",
@@ -352,7 +448,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T13:16:37.648Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue1d": {
       "id": "us6000ue1d",
@@ -374,7 +470,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T04:18:49.932Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue1b": {
       "id": "us6000ue1b",
@@ -396,7 +492,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T04:18:49.932Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ue0r": {
       "id": "us6000ue0r",
@@ -418,7 +514,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T04:18:49.932Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udwp": {
       "id": "us6000udwp",
@@ -440,7 +536,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-27T22:38:05.845Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udu6": {
       "id": "us6000udu6",
@@ -462,7 +558,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-27T13:59:20.946Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udqa": {
       "id": "us6000udqa",
@@ -484,7 +580,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-26T21:59:30.658Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udnc": {
       "id": "us6000udnc",
@@ -506,7 +602,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-27T22:38:05.845Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udm8": {
       "id": "us6000udm8",
@@ -529,7 +625,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-26T12:51:25.757Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udm5": {
       "id": "us6000udm5",
@@ -551,7 +647,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-26T12:51:25.757Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udf2": {
       "id": "us6000udf2",
@@ -573,7 +669,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-25T20:42:19.692Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udew": {
       "id": "us6000udew",
@@ -595,7 +691,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-25T11:41:17.831Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udef": {
       "id": "us6000udef",
@@ -617,7 +713,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-25T11:41:17.831Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udck": {
       "id": "us6000udck",
@@ -625,7 +721,7 @@
         "us6000udck"
       ],
       "hazardType": "EQ",
-      "title": "2 km NNW of Cabatuan, Philippines",
+      "title": "1 km W of Cabatuan, Philippines",
       "tier": "none",
       "gdacsAlert": null,
       "pagerAlert": null,
@@ -639,7 +735,29 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-25T02:35:42.964Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
+    },
+    "us6000uev8": {
+      "id": "us6000uev8",
+      "aliases": [
+        "us6000uev8"
+      ],
+      "hazardType": "EQ",
+      "title": "233 km WSW of Sinabang, Indonesia",
+      "tier": "none",
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "mag": 4.2,
+      "countries": [],
+      "feeds": [
+        "usgs"
+      ],
+      "eventTimeMs": 1795562182000,
+      "hadSupplementary": false,
+      "everReported": false,
+      "state": "new",
+      "firstSeenAt": "2026-12-02T09:30:13.682Z",
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udau": {
       "id": "us6000udau",
@@ -661,7 +779,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-25T02:35:42.964Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ud70": {
       "id": "us6000ud70",
@@ -681,9 +799,9 @@
       "eventTimeMs": 1795521095000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-01T11:42:04.461Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ud41": {
       "id": "us6000ud41",
@@ -705,7 +823,29 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-24T06:30:11.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
+    },
+    "us6000ud35": {
+      "id": "us6000ud35",
+      "aliases": [
+        "us6000ud35"
+      ],
+      "hazardType": "EQ",
+      "title": "66 km W of Tobelo, Indonesia",
+      "tier": "none",
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "mag": 4.6,
+      "countries": [],
+      "feeds": [
+        "usgs"
+      ],
+      "eventTimeMs": 1795479306000,
+      "hadSupplementary": false,
+      "everReported": false,
+      "state": "new",
+      "firstSeenAt": "2026-12-02T09:30:13.682Z",
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000uek6": {
       "id": "us6000uek6",
@@ -725,9 +865,9 @@
       "eventTimeMs": 1795476836000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-01T11:42:04.461Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucz8": {
       "id": "us6000ucz8",
@@ -749,7 +889,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T22:44:04.782Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucyd": {
       "id": "us6000ucyd",
@@ -771,7 +911,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T22:44:04.782Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucx6": {
       "id": "us6000ucx6",
@@ -793,7 +933,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T11:10:51.680Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucwx": {
       "id": "us6000ucwx",
@@ -815,7 +955,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T22:44:04.782Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucws": {
       "id": "us6000ucws",
@@ -837,7 +977,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T11:10:51.680Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucwk": {
       "id": "us6000ucwk",
@@ -859,7 +999,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T22:44:04.782Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucv4": {
       "id": "us6000ucv4",
@@ -881,7 +1021,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T02:33:06.987Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucv2": {
       "id": "us6000ucv2",
@@ -903,7 +1043,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T02:33:06.987Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucrb": {
       "id": "us6000ucrb",
@@ -925,7 +1065,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-22T16:25:15.831Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucr3": {
       "id": "us6000ucr3",
@@ -947,7 +1087,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-22T08:09:43.391Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucpj": {
       "id": "us6000ucpj",
@@ -969,7 +1109,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-22T01:11:27.467Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucnl": {
       "id": "us6000ucnl",
@@ -991,7 +1131,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-22T01:11:27.467Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucmt": {
       "id": "us6000ucmt",
@@ -1013,7 +1153,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-21T21:04:36.143Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucij": {
       "id": "us6000ucij",
@@ -1037,7 +1177,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-21T15:33:47.043Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucax": {
       "id": "us6000ucax",
@@ -1059,7 +1199,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-21T00:20:28.313Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000uc96": {
       "id": "us6000uc96",
@@ -1081,7 +1221,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-20T18:46:27.925Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000uc3v": {
       "id": "us6000uc3v",
@@ -1103,7 +1243,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-20T02:32:32.912Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000uc26": {
       "id": "us6000uc26",
@@ -1125,7 +1265,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-19T21:23:51.575Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ubxb": {
       "id": "us6000ubxb",
@@ -1147,7 +1287,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-19T04:05:49.721Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ubvt": {
       "id": "us6000ubvt",
@@ -1169,7 +1309,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-18T23:04:05.441Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyyh": {
       "id": "us7000tyyh",
@@ -1191,7 +1331,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-25T11:41:17.831Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyy2": {
       "id": "us7000tyy2",
@@ -1213,7 +1353,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-18T07:11:55.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udga": {
       "id": "us6000udga",
@@ -1235,7 +1375,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T10:11:16.391Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyxi": {
       "id": "us7000tyxi",
@@ -1258,7 +1398,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-18T07:11:55.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udg9": {
       "id": "us6000udg9",
@@ -1280,7 +1420,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyxc": {
       "id": "us7000tyxc",
@@ -1302,7 +1442,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-18T07:11:55.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyx9": {
       "id": "us7000tyx9",
@@ -1324,7 +1464,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tywx": {
       "id": "us7000tywx",
@@ -1346,7 +1486,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-18T07:11:55.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000udg5": {
       "id": "us6000udg5",
@@ -1368,7 +1508,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-30T09:45:02.001Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyum": {
       "id": "us7000tyum",
@@ -1390,7 +1530,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-18T00:00:12.022Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tys6": {
       "id": "us7000tys6",
@@ -1412,7 +1552,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-18T16:32:46.480Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ud9n": {
       "id": "us6000ud9n",
@@ -1434,7 +1574,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-25T02:35:42.964Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tynx": {
       "id": "us7000tynx",
@@ -1456,7 +1596,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-18T07:11:55.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tymu": {
       "id": "us7000tymu",
@@ -1480,7 +1620,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-17T00:10:27.948Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyjz": {
       "id": "us7000tyjz",
@@ -1502,7 +1642,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-16T16:03:55.384Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyil": {
       "id": "us7000tyil",
@@ -1524,7 +1664,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-16T16:03:55.384Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyii": {
       "id": "us7000tyii",
@@ -1546,7 +1686,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-16T16:03:55.384Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ud84": {
       "id": "us6000ud84",
@@ -1568,7 +1708,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-25T02:35:42.964Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ud0n": {
       "id": "us6000ud0n",
@@ -1590,7 +1730,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-24T06:30:11.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyg6": {
       "id": "us7000tyg6",
@@ -1612,7 +1752,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T23:55:34.907Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyg0": {
       "id": "us7000tyg0",
@@ -1634,7 +1774,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T23:55:34.907Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyfb": {
       "id": "us7000tyfb",
@@ -1656,7 +1796,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T19:59:07.303Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyf4": {
       "id": "us7000tyf4",
@@ -1678,7 +1818,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T19:59:07.303Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyeu": {
       "id": "us7000tyeu",
@@ -1700,7 +1840,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T19:59:07.303Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyes": {
       "id": "us7000tyes",
@@ -1722,7 +1862,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T19:59:07.303Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyek": {
       "id": "us7000tyek",
@@ -1744,7 +1884,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T14:42:07.005Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tydm": {
       "id": "us7000tydm",
@@ -1766,7 +1906,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T14:42:07.005Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyan": {
       "id": "us7000tyan",
@@ -1788,7 +1928,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T00:24:34.324Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000ty9v": {
       "id": "us7000ty9v",
@@ -1810,7 +1950,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-14T20:38:26.560Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000ty9l": {
       "id": "us7000ty9l",
@@ -1832,7 +1972,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-14T20:38:26.560Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000ty6n": {
       "id": "us7000ty6n",
@@ -1854,7 +1994,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-14T09:20:22.771Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucby": {
       "id": "us6000ucby",
@@ -1876,7 +2016,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-27T04:07:37.554Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000ty5b": {
       "id": "us7000ty5b",
@@ -1898,7 +2038,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T00:24:34.324Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000ty0g": {
       "id": "us7000ty0g",
@@ -1920,7 +2060,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-13T16:47:54.865Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txz0": {
       "id": "us7000txz0",
@@ -1942,7 +2082,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-13T16:47:54.865Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txyq": {
       "id": "us7000txyq",
@@ -1964,7 +2104,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-13T08:48:42.287Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txy5": {
       "id": "us7000txy5",
@@ -1986,7 +2126,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-13T08:48:42.287Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txvw": {
       "id": "us7000txvw",
@@ -2008,7 +2148,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-12T20:55:45.813Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txvi": {
       "id": "us7000txvi",
@@ -2030,7 +2170,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-30T22:56:53.286Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txtd": {
       "id": "us7000txtd",
@@ -2052,7 +2192,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-12T20:55:45.813Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us6000ucaf": {
       "id": "us6000ucaf",
@@ -2074,7 +2214,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-22T21:58:31.917Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txsu": {
       "id": "us7000txsu",
@@ -2096,7 +2236,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-12T20:55:45.813Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txs5": {
       "id": "us7000txs5",
@@ -2118,7 +2258,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-13T08:48:42.287Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txj0": {
       "id": "us7000txj0",
@@ -2140,7 +2280,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T22:44:04.782Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txiw": {
       "id": "us7000txiw",
@@ -2162,7 +2302,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-12T13:09:59.616Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txiv": {
       "id": "us7000txiv",
@@ -2184,7 +2324,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-13T01:46:13.757Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txir": {
       "id": "us7000txir",
@@ -2206,7 +2346,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-11T17:25:19.828Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txf8": {
       "id": "us7000txf8",
@@ -2228,7 +2368,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-12T04:22:52.739Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tz2m": {
       "id": "us7000tz2m",
@@ -2250,7 +2390,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-20T02:32:32.912Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tz2h": {
       "id": "us7000tz2h",
@@ -2272,7 +2412,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T22:44:04.782Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txbi": {
       "id": "us7000txbi",
@@ -2294,7 +2434,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-10T17:41:19.692Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txb6": {
       "id": "us7000txb6",
@@ -2316,7 +2456,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-10T22:33:51.379Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tx9z": {
       "id": "us7000tx9z",
@@ -2338,7 +2478,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-10T10:00:10.173Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tx8d": {
       "id": "us7000tx8d",
@@ -2350,7 +2490,7 @@
       "tier": "green",
       "gdacsAlert": null,
       "pagerAlert": "green",
-      "mag": 5.4,
+      "mag": 5.3,
       "countries": [],
       "feeds": [
         "usgs"
@@ -2358,9 +2498,9 @@
       "eventTimeMs": 1794275604000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "unchanged",
+      "state": "revised",
       "firstSeenAt": "2026-11-10T02:15:58.770Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tz1r": {
       "id": "us7000tz1r",
@@ -2382,7 +2522,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-20T02:32:32.912Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txa7": {
       "id": "us7000txa7",
@@ -2404,7 +2544,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-11T02:12:26.726Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tx9s": {
       "id": "us7000tx9s",
@@ -2426,7 +2566,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-10T22:33:51.379Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tz0x": {
       "id": "us7000tz0x",
@@ -2448,7 +2588,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-30T22:56:53.286Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tx4r": {
       "id": "us7000tx4r",
@@ -2470,7 +2610,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-12T20:55:45.813Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txa8": {
       "id": "us7000txa8",
@@ -2492,7 +2632,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-21T00:20:28.313Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tx48": {
       "id": "us7000tx48",
@@ -2514,7 +2654,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-09T19:13:57.985Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tx3c": {
       "id": "us7000tx3c",
@@ -2536,7 +2676,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-09T19:13:57.985Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tx34": {
       "id": "us7000tx34",
@@ -2558,7 +2698,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-09T19:13:57.985Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tx32": {
       "id": "us7000tx32",
@@ -2580,7 +2720,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-09T19:13:57.985Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tz0h": {
       "id": "us7000tz0h",
@@ -2602,7 +2742,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-21T15:33:47.043Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tz06": {
       "id": "us7000tz06",
@@ -2622,9 +2762,9 @@
       "eventTimeMs": 1794198208000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-01T11:42:04.461Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tz00": {
       "id": "us7000tz00",
@@ -2646,7 +2786,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T10:11:16.391Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tylt": {
       "id": "us7000tylt",
@@ -2668,7 +2808,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-30T22:56:53.286Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tyls": {
       "id": "us7000tyls",
@@ -2688,9 +2828,9 @@
       "eventTimeMs": 1794162664000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-01T11:42:04.461Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twyd": {
       "id": "us7000twyd",
@@ -2712,7 +2852,29 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-08T17:58:08.265Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
+    },
+    "us7000tyle": {
+      "id": "us7000tyle",
+      "aliases": [
+        "us7000tyle"
+      ],
+      "hazardType": "EQ",
+      "title": "75 km NNE of Tobelo, Indonesia",
+      "tier": "none",
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "mag": 4.2,
+      "countries": [],
+      "feeds": [
+        "usgs"
+      ],
+      "eventTimeMs": 1794119689000,
+      "hadSupplementary": false,
+      "everReported": false,
+      "state": "new",
+      "firstSeenAt": "2026-12-02T09:30:13.682Z",
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twuy": {
       "id": "us7000twuy",
@@ -2734,7 +2896,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-30T00:53:01.724Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twur": {
       "id": "us7000twur",
@@ -2756,7 +2918,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-07T23:53:43.104Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twu1": {
       "id": "us7000twu1",
@@ -2778,7 +2940,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-07T23:53:43.104Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000ty2y": {
       "id": "us7000ty2y",
@@ -2798,9 +2960,9 @@
       "eventTimeMs": 1794080700000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-01T11:42:04.461Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000ty2x": {
       "id": "us7000ty2x",
@@ -2820,9 +2982,9 @@
       "eventTimeMs": 1794080072000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-01T11:42:04.461Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twrh": {
       "id": "us7000twrh",
@@ -2844,7 +3006,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-07T16:36:10.130Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twqr": {
       "id": "us7000twqr",
@@ -2866,7 +3028,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-07T10:26:35.612Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000ty2b": {
       "id": "us7000ty2b",
@@ -2888,7 +3050,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-24T06:30:11.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000ty27": {
       "id": "us7000ty27",
@@ -2910,7 +3072,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-24T06:30:11.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twmr": {
       "id": "us7000twmr",
@@ -2932,7 +3094,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-06T23:28:17.874Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twhh": {
       "id": "us7000twhh",
@@ -2954,7 +3116,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-06T18:31:39.374Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twg8": {
       "id": "us7000twg8",
@@ -2976,7 +3138,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-09T19:13:57.985Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twfk": {
       "id": "us7000twfk",
@@ -2998,7 +3160,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-06T11:37:18.642Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twf2": {
       "id": "us7000twf2",
@@ -3020,7 +3182,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-06T11:37:18.642Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000ty1e": {
       "id": "us7000ty1e",
@@ -3042,7 +3204,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-30T00:53:01.724Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twdk": {
       "id": "us7000twdk",
@@ -3064,7 +3226,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-06T23:28:17.874Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txzp": {
       "id": "us7000txzp",
@@ -3086,7 +3248,29 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-13T16:47:54.865Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
+    },
+    "us7000txzl": {
+      "id": "us7000txzl",
+      "aliases": [
+        "us7000txzl"
+      ],
+      "hazardType": "EQ",
+      "title": "southwest of Sumatra, Indonesia",
+      "tier": "none",
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "mag": 4.3,
+      "countries": [],
+      "feeds": [
+        "usgs"
+      ],
+      "eventTimeMs": 1793856557000,
+      "hadSupplementary": false,
+      "everReported": false,
+      "state": "new",
+      "firstSeenAt": "2026-12-02T09:30:13.682Z",
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txzj": {
       "id": "us7000txzj",
@@ -3108,7 +3292,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T13:16:37.648Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txur": {
       "id": "us7000txur",
@@ -3130,7 +3314,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-13T01:46:13.757Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tw6s": {
       "id": "us7000tw6s",
@@ -3152,7 +3336,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-17T17:40:33.350Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000twh7": {
       "id": "us7000twh7",
@@ -3174,7 +3358,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-06T18:31:39.374Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txuj": {
       "id": "us7000txuj",
@@ -3196,7 +3380,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-24T18:13:07.983Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txue": {
       "id": "us7000txue",
@@ -3218,7 +3402,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-25T20:42:19.692Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tvwj": {
       "id": "us7000tvwj",
@@ -3240,7 +3424,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-04T17:48:47.213Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txu8": {
       "id": "us7000txu8",
@@ -3262,7 +3446,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-24T18:13:07.983Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tvvc": {
       "id": "us7000tvvc",
@@ -3284,7 +3468,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-04T17:48:47.213Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txu6": {
       "id": "us7000txu6",
@@ -3306,7 +3490,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-13T01:46:13.757Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txls": {
       "id": "us7000txls",
@@ -3328,7 +3512,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-16T16:03:55.384Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tva7": {
       "id": "us7000tva7",
@@ -3350,7 +3534,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-03T17:17:13.473Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tva4": {
       "id": "us7000tva4",
@@ -3372,7 +3556,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-03T22:21:52.198Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txlh": {
       "id": "us7000txlh",
@@ -3394,7 +3578,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-24T18:13:07.983Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txlf": {
       "id": "us7000txlf",
@@ -3416,7 +3600,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-24T18:13:07.983Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txld": {
       "id": "us7000txld",
@@ -3438,7 +3622,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-26T12:51:25.757Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tv3l": {
       "id": "us7000tv3l",
@@ -3460,7 +3644,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-03T17:17:13.473Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txl4": {
       "id": "us7000txl4",
@@ -3482,7 +3666,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-27T04:07:37.554Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tuzg": {
       "id": "us7000tuzg",
@@ -3504,7 +3688,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-05T23:43:29.813Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txk0": {
       "id": "us7000txk0",
@@ -3526,7 +3710,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-23T22:44:04.782Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tuvx": {
       "id": "us7000tuvx",
@@ -3548,7 +3732,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-02T19:50:14.775Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tuv5": {
       "id": "us7000tuv5",
@@ -3570,7 +3754,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-02T09:42:40.034Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tuuy": {
       "id": "us7000tuuy",
@@ -3592,7 +3776,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-02T09:42:40.034Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txjr": {
       "id": "us7000txjr",
@@ -3614,7 +3798,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-24T18:13:07.983Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tuua": {
       "id": "us7000tuua",
@@ -3636,7 +3820,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-02T09:42:40.034Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tutf": {
       "id": "us7000tutf",
@@ -3658,7 +3842,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-02T09:42:40.034Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000txjh": {
       "id": "us7000txjh",
@@ -3680,7 +3864,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-15T07:05:50.024Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tusv": {
       "id": "us7000tusv",
@@ -3702,7 +3886,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-02T02:22:04.560Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "us7000tusp": {
       "id": "us7000tusp",
@@ -3724,165 +3908,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-02T02:22:04.560Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
-    },
-    "us7000tuqy": {
-      "id": "us7000tuqy",
-      "aliases": [
-        "us7000tuqy"
-      ],
-      "hazardType": "EQ",
-      "title": "99 km SW of Basco, Philippines",
-      "tier": "none",
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "mag": 4.6,
-      "countries": [],
-      "feeds": [
-        "usgs"
-      ],
-      "eventTimeMs": 1793558576000,
-      "hadSupplementary": false,
-      "everReported": false,
-      "state": "unchanged",
-      "firstSeenAt": "2026-11-01T23:00:03.876Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
-    },
-    "us7000tuqi": {
-      "id": "us7000tuqi",
-      "aliases": [
-        "us7000tuqi"
-      ],
-      "hazardType": "EQ",
-      "title": "69 km SSE of Yonakuni, Japan",
-      "tier": "none",
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "mag": 4.7,
-      "countries": [],
-      "feeds": [
-        "usgs"
-      ],
-      "eventTimeMs": 1793552480000,
-      "hadSupplementary": false,
-      "everReported": false,
-      "state": "unchanged",
-      "firstSeenAt": "2026-11-01T19:32:13.032Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
-    },
-    "us7000tup7": {
-      "id": "us7000tup7",
-      "aliases": [
-        "us7000tup7"
-      ],
-      "hazardType": "EQ",
-      "title": "259 km S of Ambon, Indonesia",
-      "tier": "none",
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "mag": 4.4,
-      "countries": [],
-      "feeds": [
-        "usgs"
-      ],
-      "eventTimeMs": 1793529116000,
-      "hadSupplementary": false,
-      "everReported": false,
-      "state": "unchanged",
-      "firstSeenAt": "2026-11-01T14:59:23.768Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
-    },
-    "us7000tunq": {
-      "id": "us7000tunq",
-      "aliases": [
-        "us7000tunq"
-      ],
-      "hazardType": "EQ",
-      "title": "32 km SE of Jiufen, Taiwan",
-      "tier": "none",
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "mag": 4.9,
-      "countries": [],
-      "feeds": [
-        "usgs"
-      ],
-      "eventTimeMs": 1793521207000,
-      "hadSupplementary": false,
-      "everReported": false,
-      "state": "unchanged",
-      "firstSeenAt": "2026-11-01T14:59:23.768Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
-    },
-    "us7000txce": {
-      "id": "us7000txce",
-      "aliases": [
-        "us7000txce"
-      ],
-      "hazardType": "EQ",
-      "title": "37 km N of Meulaboh, Indonesia",
-      "tier": "none",
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "mag": 4.4,
-      "countries": [],
-      "feeds": [
-        "usgs"
-      ],
-      "eventTimeMs": 1793511538000,
-      "hadSupplementary": false,
-      "everReported": false,
-      "state": "unchanged",
-      "firstSeenAt": "2026-11-11T09:34:55.082Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
-    },
-    "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn": {
-      "id": "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn",
-      "aliases": [
-        "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn"
-      ],
-      "hazardType": "OTHER",
-      "title": "Indonesia: Drought - Sep 2026",
-      "tier": "none",
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "mag": null,
-      "countries": [
-        "Indonesia"
-      ],
-      "feeds": [
-        "reliefweb"
-      ],
-      "eventTimeMs": null,
-      "hadSupplementary": true,
-      "everReported": true,
-      "state": "new",
-      "firstSeenAt": "2026-12-01T11:42:04.461Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
-    },
-    "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl": {
-      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl",
-      "aliases": [
-        "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl"
-      ],
-      "hazardType": "OTHER",
-      "title": "Philippines: Floods - Aug 2026",
-      "tier": "none",
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "mag": null,
-      "countries": [
-        "Philippines"
-      ],
-      "feeds": [
-        "reliefweb"
-      ],
-      "eventTimeMs": null,
-      "hadSupplementary": true,
-      "everReported": true,
-      "state": "unchanged",
-      "firstSeenAt": "2026-11-18T07:11:55.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
     "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr": {
       "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr",
@@ -3906,21 +3932,21 @@
       "everReported": true,
       "state": "unchanged",
       "firstSeenAt": "2026-11-18T07:11:55.914Z",
-      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+      "lastSeenAt": "2026-12-02T09:30:13.682Z"
     },
-    "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr": {
-      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr",
+    "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn": {
+      "id": "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn",
       "aliases": [
-        "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr"
+        "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn"
       ],
       "hazardType": "OTHER",
-      "title": "Myanmar: Floods - Jun 2026 (fixture)",
+      "title": "Indonesia: Drought - Sep 2026",
       "tier": "none",
       "gdacsAlert": null,
       "pagerAlert": null,
       "mag": null,
       "countries": [
-        "Myanmar"
+        "Indonesia"
       ],
       "feeds": [
         "reliefweb"
@@ -3929,8 +3955,32 @@
       "hadSupplementary": true,
       "everReported": true,
       "state": "deleted",
-      "firstSeenAt": "2026-11-30T22:56:53.286Z",
-      "lastSeenAt": "2026-11-30T22:56:53.286Z"
+      "firstSeenAt": "2026-12-01T11:42:04.461Z",
+      "lastSeenAt": "2026-12-01T11:42:04.461Z"
+    },
+    "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl": {
+      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl",
+      "aliases": [
+        "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl"
+      ],
+      "hazardType": "OTHER",
+      "title": "Philippines: Floods - Aug 2026",
+      "tier": "none",
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "mag": null,
+      "countries": [
+        "Philippines"
+      ],
+      "feeds": [
+        "reliefweb"
+      ],
+      "eventTimeMs": null,
+      "hadSupplementary": true,
+      "everReported": true,
+      "state": "deleted",
+      "firstSeenAt": "2026-11-18T07:11:55.914Z",
+      "lastSeenAt": "2026-12-01T11:42:04.461Z"
     }
   }
 }
