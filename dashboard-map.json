@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:27:20.357Z",
+  "generatedAt": "2026-12-04T23:29:10.466Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -13,12 +13,12 @@
     {
       "feed": "gdacs",
       "status": "live",
-      "detail": "3 in-scope record(s)"
+      "detail": "2 in-scope record(s)"
     },
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "169 in-scope event(s)"
+      "detail": "173 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,7 +27,7 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-04T07:47:49.182Z",
+    "priorRunAt": "2026-12-04T16:27:20.357Z",
     "changes": []
   },
   "stories": [
@@ -108,32 +108,52 @@
       }
     },
     {
+      "id": "us6000ufq1",
+      "hazardType": "EQ",
+      "title": "6 km S of Lampitak, Philippines",
+      "countries": [],
+      "lat": 6.3753,
+      "lon": 125.0554,
+      "timeUtc": "Fri, 04 Dec 2026 18:54:13 GMT",
+      "mag": 4.2,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us6000ufq1"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufq1"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us6000uf62",
       "hazardType": "EQ",
-      "title": "Earthquake in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
+      "title": "192 km NW of Tobelo, Indonesia",
+      "countries": [],
       "lat": 2.9808,
       "lon": 126.8108,
       "timeUtc": "Wed, 02 Dec 2026 20:07:10 GMT",
       "mag": 5.4,
-      "gdacsAlert": "Green",
+      "gdacsAlert": null,
       "pagerAlert": "green",
       "triageSeverity": "green",
       "suppressed": true,
-      "reconciled": true,
-      "state": "unchanged",
+      "reconciled": false,
+      "state": "revised",
       "aliases": [
         "us6000uf62",
-        "usauto6000uf62",
-        "1580623"
+        "usauto6000uf62"
       ],
       "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1580623&episodeid=1750284&eventtype=EQ"
-        },
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62"
@@ -156,7 +176,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us6000uf3p"
       ],
@@ -183,7 +203,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us6000uf1n"
       ],
@@ -210,7 +230,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us6000uf0z"
       ],
@@ -2338,11 +2358,11 @@
     {
       "id": "us7000tyfb",
       "hazardType": "EQ",
-      "title": "273 km W of Tual, Indonesia",
+      "title": "266 km W of Tual, Indonesia",
       "countries": [],
-      "lat": -6.0924,
-      "lon": 130.3237,
-      "timeUtc": "Sun, 15 Nov 2026 16:06:14 GMT",
+      "lat": -6.0634,
+      "lon": 130.3828,
+      "timeUtc": "Sun, 15 Nov 2026 16:06:16 GMT",
       "mag": 4.2,
       "gdacsAlert": null,
       "pagerAlert": null,
@@ -2365,10 +2385,10 @@
     {
       "id": "us7000tyf4",
       "hazardType": "EQ",
-      "title": "169 km NW of Gorontalo, Indonesia",
+      "title": "164 km NW of Gorontalo, Indonesia",
       "countries": [],
-      "lat": 1.7527,
-      "lon": 122.1345,
+      "lat": 1.7296,
+      "lon": 122.1839,
       "timeUtc": "Sun, 15 Nov 2026 15:41:14 GMT",
       "mag": 5.1,
       "gdacsAlert": null,
@@ -2392,10 +2412,10 @@
     {
       "id": "us7000tyeu",
       "hazardType": "EQ",
-      "title": "27 km SW of Minbu, Burma (Myanmar)",
+      "title": "29 km SW of Minbu, Burma (Myanmar)",
       "countries": [],
-      "lat": 19.9786,
-      "lon": 94.7157,
+      "lat": 19.9902,
+      "lon": 94.6731,
       "timeUtc": "Sun, 15 Nov 2026 14:32:03 GMT",
       "mag": 4.4,
       "gdacsAlert": null,
@@ -2419,11 +2439,11 @@
     {
       "id": "us7000tyes",
       "hazardType": "EQ",
-      "title": "27 km ESE of Union, Philippines",
+      "title": "15 km E of Union, Philippines",
       "countries": [],
-      "lat": 9.6916,
-      "lon": 126.3512,
-      "timeUtc": "Sun, 15 Nov 2026 14:17:52 GMT",
+      "lat": 9.7806,
+      "lon": 126.2461,
+      "timeUtc": "Sun, 15 Nov 2026 14:17:55 GMT",
       "mag": 4.6,
       "gdacsAlert": null,
       "pagerAlert": null,
@@ -2444,13 +2464,40 @@
       "imagery": null
     },
     {
+      "id": "us6000ud0r",
+      "hazardType": "EQ",
+      "title": "8 km S of Union, Philippines",
+      "countries": [],
+      "lat": 9.6799,
+      "lon": 126.11,
+      "timeUtc": "Sun, 15 Nov 2026 13:42:15 GMT",
+      "mag": 5.5,
+      "gdacsAlert": null,
+      "pagerAlert": "green",
+      "triageSeverity": "green",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us6000ud0r"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud0r"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us7000tyek",
       "hazardType": "EQ",
-      "title": "9 km E of Union, Philippines",
+      "title": "17 km E of Pilar, Philippines",
       "countries": [],
-      "lat": 9.7595,
-      "lon": 126.2,
-      "timeUtc": "Sun, 15 Nov 2026 13:41:35 GMT",
+      "lat": 9.8669,
+      "lon": 126.2599,
+      "timeUtc": "Sun, 15 Nov 2026 13:41:39 GMT",
       "mag": 5.5,
       "gdacsAlert": null,
       "pagerAlert": "green",
@@ -2924,6 +2971,60 @@
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txs5"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "us6000uc19",
+      "hazardType": "EQ",
+      "title": "112 km WNW of Ternate, Indonesia",
+      "countries": [],
+      "lat": 1.1722,
+      "lon": 126.45,
+      "timeUtc": "Wed, 11 Nov 2026 18:47:06 GMT",
+      "mag": 4.4,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us6000uc19"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc19"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "us6000uc18",
+      "hazardType": "EQ",
+      "title": "2 km W of Wawa, Philippines",
+      "countries": [],
+      "lat": 13.7408,
+      "lon": 121.0269,
+      "timeUtc": "Wed, 11 Nov 2026 18:21:36 GMT",
+      "mag": 4.2,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us6000uc18"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc18"
         }
       ],
       "supplementary": [],
