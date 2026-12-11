@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:32:14.427Z",
+  "generatedAt": "2026-12-11T01:56:53.529Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -12,13 +12,13 @@
   "feedHealth": [
     {
       "feed": "gdacs",
-      "status": "live",
-      "detail": "5 in-scope record(s)"
+      "status": "unavailable",
+      "detail": "fetch failed: The operation was aborted due to timeout"
     },
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "167 in-scope event(s)"
+      "detail": "161 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,184 +27,43 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-09T19:22:44.100Z",
+    "priorRunAt": "2026-12-10T08:32:14.427Z",
     "changes": [
       {
-        "kind": "deleted",
-        "storyId": "1104239",
-        "title": "Flood in Malaysia",
-        "hazardType": "FL",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "deleted",
-        "storyId": "1104253",
-        "title": "Flood in Indonesia",
-        "hazardType": "FL",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "deleted",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr",
-        "title": "Myanmar: Floods - Jun 2026 (fixture)",
+        "kind": "new",
+        "storyId": "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn",
+        "title": "Indonesia: Drought - Sep 2026",
         "hazardType": "OTHER",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
+        "detail": "new no alert-tier story"
       }
     ]
   },
   "stories": [
     {
-      "id": "1581845",
+      "id": "us6000uhhj",
       "hazardType": "EQ",
-      "title": "Earthquake in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": -8.5909,
-      "lon": 111.4983,
-      "timeUtc": "2026-12-09T18:01:23",
-      "mag": null,
-      "gdacsAlert": "Green",
+      "title": "Pulau Pulau Tanimbar, Indonesia",
+      "countries": [],
+      "lat": -7.9559,
+      "lon": 130.2902,
+      "timeUtc": "Thu, 10 Dec 2026 16:22:13 GMT",
+      "mag": 5.1,
+      "gdacsAlert": null,
       "pagerAlert": null,
-      "triageSeverity": "green",
+      "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
       "state": "new",
       "aliases": [
-        "1581845"
+        "us6000uhhj"
       ],
       "sources": [
         {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1581845&episodeid=1751638&eventtype=EQ"
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj"
         }
       ],
       "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "1581843",
-      "hazardType": "EQ",
-      "title": "Earthquake in Myanmar",
-      "countries": [
-        "Myanmar"
-      ],
-      "lat": 25.2015,
-      "lon": 95.0957,
-      "timeUtc": "2026-12-09T17:32:00",
-      "mag": null,
-      "gdacsAlert": "Green",
-      "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "new",
-      "aliases": [
-        "1581843"
-      ],
-      "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1581843&episodeid=1751646&eventtype=EQ"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "1581796",
-      "hazardType": "EQ",
-      "title": "Earthquake in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": -6.3793,
-      "lon": 104.5226,
-      "timeUtc": "2026-12-09T12:03:12",
-      "mag": null,
-      "gdacsAlert": "Green",
-      "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "new",
-      "aliases": [
-        "1581796"
-      ],
-      "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1581796&episodeid=1751588&eventtype=EQ"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "1581783",
-      "hazardType": "EQ",
-      "title": "Earthquake in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": -6.0713,
-      "lon": 131.4254,
-      "timeUtc": "2026-12-09T09:54:55",
-      "mag": null,
-      "gdacsAlert": "Green",
-      "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "new",
-      "aliases": [
-        "1581783"
-      ],
-      "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1581783&episodeid=1751571&eventtype=EQ"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "1104310",
-      "hazardType": "FL",
-      "title": "Flood in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": -4.5702,
-      "lon": 103.925,
-      "timeUtc": "2026-12-07T01:00:00",
-      "mag": null,
-      "gdacsAlert": "Green",
-      "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": false,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "1104310"
-      ],
-      "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104310&episodeid=1&eventtype=FL"
-        }
-      ],
-      "supplementary": [
-        {
-          "title": "Indonesia: Drought - Sep 2026",
-          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
-        },
-        {
-          "title": "Indonesia: Earthquake - Aug 2026",
-          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
-        }
-      ],
       "imagery": null
     },
     {
@@ -829,6 +688,33 @@
       "imagery": null
     },
     {
+      "id": "us6000uh9n",
+      "hazardType": "EQ",
+      "title": "98 km SSE of Teluk Dalam, Indonesia",
+      "countries": [],
+      "lat": -0.2176,
+      "lon": 98.219,
+      "timeUtc": "Thu, 03 Dec 2026 05:14:52 GMT",
+      "mag": 4.4,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us6000uh9n"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9n"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us6000uf62",
       "hazardType": "EQ",
       "title": "192 km NW of Tobelo, Indonesia",
@@ -1410,7 +1296,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "revised",
+      "state": "unchanged",
       "aliases": [
         "us6000ue1d"
       ],
@@ -1526,6 +1412,33 @@
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udu6"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "us6000ufd4",
+      "hazardType": "EQ",
+      "title": "75 km N of Ruteng, Indonesia",
+      "countries": [],
+      "lat": -7.9358,
+      "lon": 120.3411,
+      "timeUtc": "Thu, 26 Nov 2026 18:23:45 GMT",
+      "mag": 4.2,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us6000ufd4"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufd4"
         }
       ],
       "supplementary": [],
@@ -1654,7 +1567,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000uf2p"
       ],
@@ -1816,7 +1729,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000uev3"
       ],
@@ -1843,7 +1756,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "revised",
+      "state": "unchanged",
       "aliases": [
         "us6000udau"
       ],
@@ -1994,10 +1907,10 @@
     {
       "id": "us6000ucz8",
       "hazardType": "EQ",
-      "title": "240 km SW of Tual, Indonesia",
+      "title": "243 km SW of Tual, Indonesia",
       "countries": [],
-      "lat": -6.9535,
-      "lon": 131.0266,
+      "lat": -6.9906,
+      "lon": 131.0209,
       "timeUtc": "Mon, 23 Nov 2026 15:55:43 GMT",
       "mag": 4.4,
       "gdacsAlert": null,
@@ -2275,7 +2188,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000udya"
       ],
@@ -2428,11 +2341,11 @@
     {
       "id": "us6000ucax",
       "hazardType": "EQ",
-      "title": "109 km NNE of Lospalos, Timor Leste",
+      "title": "118 km NNE of Lospalos, Timor Leste",
       "countries": [],
-      "lat": -7.6315,
-      "lon": 127.4332,
-      "timeUtc": "Fri, 20 Nov 2026 16:41:13 GMT",
+      "lat": -7.5961,
+      "lon": 127.5361,
+      "timeUtc": "Fri, 20 Nov 2026 16:41:15 GMT",
       "mag": 4.4,
       "gdacsAlert": null,
       "pagerAlert": null,
@@ -2671,10 +2584,10 @@
     {
       "id": "us6000ubvt",
       "hazardType": "EQ",
-      "title": "12 km SSE of Jimalalud, Philippines",
+      "title": "12 km E of Tampocon, Philippines",
       "countries": [],
-      "lat": 9.8835,
-      "lon": 123.257,
+      "lat": 9.8633,
+      "lon": 123.2449,
       "timeUtc": "Wed, 18 Nov 2026 20:30:54 GMT",
       "mag": 4.4,
       "gdacsAlert": null,
@@ -2690,6 +2603,33 @@
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubvt"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "us6000udgv",
+      "hazardType": "EQ",
+      "title": "95 km E of Pilar, Philippines",
+      "countries": [],
+      "lat": 9.9069,
+      "lon": 126.9737,
+      "timeUtc": "Wed, 18 Nov 2026 17:35:43 GMT",
+      "mag": 4.1,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us6000udgv"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udgv"
         }
       ],
       "supplementary": [],
@@ -2771,6 +2711,33 @@
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udgf"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "us6000udge",
+      "hazardType": "EQ",
+      "title": "43 km NE of Labuan Bajo, Indonesia",
+      "countries": [],
+      "lat": -8.2279,
+      "lon": 120.1724,
+      "timeUtc": "Wed, 18 Nov 2026 05:15:19 GMT",
+      "mag": 4.5,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us6000udge"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udge"
         }
       ],
       "supplementary": [],
@@ -3007,7 +2974,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000uda0"
       ],
@@ -3023,10 +2990,10 @@
     {
       "id": "us7000tys6",
       "hazardType": "EQ",
-      "title": "141 km NE of Lospalos, Timor Leste",
+      "title": "151 km NE of Lospalos, Timor Leste",
       "countries": [],
-      "lat": -7.5464,
-      "lon": 127.8304,
+      "lat": -7.5203,
+      "lon": 127.9346,
       "timeUtc": "Tue, 17 Nov 2026 11:15:26 GMT",
       "mag": 4.2,
       "gdacsAlert": null,
@@ -3042,6 +3009,33 @@
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tys6"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "us6000ud9v",
+      "hazardType": "EQ",
+      "title": "265 km WSW of Tual, Indonesia",
+      "countries": [],
+      "lat": -6.1231,
+      "lon": 130.4077,
+      "timeUtc": "Tue, 17 Nov 2026 10:06:18 GMT",
+      "mag": 4.2,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us6000ud9v"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud9v"
         }
       ],
       "supplementary": [],
@@ -3295,18 +3289,18 @@
     {
       "id": "us7000tyil",
       "hazardType": "EQ",
-      "title": "68 km S of Sarangani, Philippines",
+      "title": "57 km S of Sarangani, Philippines",
       "countries": [],
-      "lat": 4.7842,
-      "lon": 125.4267,
+      "lat": 4.8852,
+      "lon": 125.4503,
       "timeUtc": "Mon, 16 Nov 2026 07:14:14 GMT",
-      "mag": 5,
+      "mag": 4.9,
       "gdacsAlert": null,
       "pagerAlert": null,
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "revised",
       "aliases": [
         "us7000tyil"
       ],
@@ -3322,18 +3316,18 @@
     {
       "id": "us7000tyii",
       "hazardType": "EQ",
-      "title": "297 km SSE of Amahai, Indonesia",
+      "title": "Banda Sea",
       "countries": [],
-      "lat": -5.807,
-      "lon": 129.9952,
-      "timeUtc": "Mon, 16 Nov 2026 07:08:09 GMT",
-      "mag": 4.3,
+      "lat": -6.1068,
+      "lon": 129.7238,
+      "timeUtc": "Mon, 16 Nov 2026 07:08:14 GMT",
+      "mag": 4.2,
       "gdacsAlert": null,
       "pagerAlert": null,
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "revised",
       "aliases": [
         "us7000tyii"
       ],
@@ -3387,7 +3381,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "revised",
+      "state": "unchanged",
       "aliases": [
         "us6000ud0n"
       ],
@@ -3889,11 +3883,11 @@
     {
       "id": "us7000txz0",
       "hazardType": "EQ",
-      "title": "84 km E of Barcelona, Philippines",
+      "title": "93 km E of Barcelona, Philippines",
       "countries": [],
-      "lat": 8.2136,
-      "lon": 127.2035,
-      "timeUtc": "Fri, 13 Nov 2026 09:40:47 GMT",
+      "lat": 8.2842,
+      "lon": 127.2751,
+      "timeUtc": "Fri, 13 Nov 2026 09:40:46 GMT",
       "mag": 4.6,
       "gdacsAlert": null,
       "pagerAlert": null,
@@ -3954,7 +3948,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000ucb9"
       ],
@@ -4197,7 +4191,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000ucaa"
       ],
@@ -4224,7 +4218,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us7000txrf"
       ],
@@ -4400,327 +4394,41 @@
       "imagery": null
     },
     {
-      "id": "us7000txf8",
-      "hazardType": "EQ",
-      "title": "63 km ENE of Blangpidie, Indonesia",
-      "countries": [],
-      "lat": 4.0067,
-      "lon": 97.3387,
-      "timeUtc": "Tue, 10 Nov 2026 22:09:06 GMT",
-      "mag": 4.6,
+      "id": "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn",
+      "hazardType": "OTHER",
+      "title": "Indonesia: Drought - Sep 2026",
+      "countries": [
+        "Indonesia"
+      ],
+      "lat": null,
+      "lon": null,
+      "timeUtc": null,
+      "mag": null,
       "gdacsAlert": null,
       "pagerAlert": null,
       "triageSeverity": "none",
-      "suppressed": true,
+      "suppressed": false,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "new",
       "aliases": [
-        "us7000txf8"
+        "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn"
       ],
       "sources": [
         {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txf8"
+          "feed": "reliefweb",
+          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
         }
       ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tz2m",
-      "hazardType": "EQ",
-      "title": "14 km SSW of Gamut, Philippines",
-      "countries": [],
-      "lat": 8.8802,
-      "lon": 126.1387,
-      "timeUtc": "Tue, 10 Nov 2026 21:07:49 GMT",
-      "mag": 4.3,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tz2m"
-      ],
-      "sources": [
+      "supplementary": [
         {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz2m"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tz2h",
-      "hazardType": "EQ",
-      "title": "20 km ESE of Union, Philippines",
-      "countries": [],
-      "lat": 9.6943,
-      "lon": 126.29,
-      "timeUtc": "Tue, 10 Nov 2026 19:23:45 GMT",
-      "mag": 4.3,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tz2h"
-      ],
-      "sources": [
+          "title": "Indonesia: Drought - Sep 2026",
+          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
+        },
         {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz2h"
+          "title": "Indonesia: Earthquake - Aug 2026",
+          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
         }
       ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tz2a",
-      "hazardType": "EQ",
-      "title": "60 km S of Daliao, Philippines",
-      "countries": [],
-      "lat": 5.3271,
-      "lon": 124.8569,
-      "timeUtc": "Tue, 10 Nov 2026 16:27:13 GMT",
-      "mag": 4.7,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tz2a"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz2a"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tz29",
-      "hazardType": "EQ",
-      "title": "33 km SW of Kendari, Indonesia",
-      "countries": [],
-      "lat": -4.1564,
-      "lon": 122.2678,
-      "timeUtc": "Tue, 10 Nov 2026 16:04:17 GMT",
-      "mag": 4.2,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tz29"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz29"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000txbi",
-      "hazardType": "EQ",
-      "title": "134 km ESE of Labuha, Indonesia",
-      "countries": [],
-      "lat": -0.9299,
-      "lon": 128.6455,
-      "timeUtc": "Tue, 10 Nov 2026 15:51:35 GMT",
-      "mag": 5.1,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000txbi"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txbi"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000txb6",
-      "hazardType": "EQ",
-      "title": "16 km S of Sukabumi, Indonesia",
-      "countries": [],
-      "lat": -7.0634,
-      "lon": 106.9536,
-      "timeUtc": "Tue, 10 Nov 2026 14:31:38 GMT",
-      "mag": 4.6,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000txb6"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txb6"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tz23",
-      "hazardType": "EQ",
-      "title": "4 km WNW of Buenavista, Philippines",
-      "countries": [],
-      "lat": 9.1379,
-      "lon": 126.1252,
-      "timeUtc": "Tue, 10 Nov 2026 10:56:29 GMT",
-      "mag": 4.5,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tz23"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz23"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tx9z",
-      "hazardType": "EQ",
-      "title": "74 km ENE of Fef, Indonesia",
-      "countries": [],
-      "lat": -0.4844,
-      "lon": 133.0177,
-      "timeUtc": "Tue, 10 Nov 2026 08:34:03 GMT",
-      "mag": 5.1,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tx9z"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx9z"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tx8d",
-      "hazardType": "EQ",
-      "title": "Pulau Pulau Tanimbar, Indonesia",
-      "countries": [],
-      "lat": -7.8462,
-      "lon": 130.309,
-      "timeUtc": "Tue, 10 Nov 2026 01:53:24 GMT",
-      "mag": 5.3,
-      "gdacsAlert": null,
-      "pagerAlert": "green",
-      "triageSeverity": "green",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tx8d"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx8d"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tz1r",
-      "hazardType": "EQ",
-      "title": "108 km SW of Modisi, Indonesia",
-      "countries": [],
-      "lat": -0.3148,
-      "lon": 123.8294,
-      "timeUtc": "Tue, 10 Nov 2026 00:49:13 GMT",
-      "mag": 4.4,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tz1r"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz1r"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000txa7",
-      "hazardType": "EQ",
-      "title": "204 km W of Abepura, Indonesia",
-      "countries": [],
-      "lat": -2.4197,
-      "lon": 138.8036,
-      "timeUtc": "Tue, 10 Nov 2026 00:11:23 GMT",
-      "mag": 4.5,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000txa7"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txa7"
-        }
-      ],
-      "supplementary": [],
       "imagery": null
     },
     {
