@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:41:38.318Z",
+  "generatedAt": "2026-12-17T13:50:33.502Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -27,25 +27,52 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-17T00:39:14.505Z",
-    "changes": [
-      {
-        "kind": "deleted",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn",
-        "title": "Indonesia: Drought - Sep 2026",
-        "hazardType": "OTHER",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "new",
-        "storyId": "1104253",
-        "title": "Flood in Indonesia",
-        "hazardType": "FL",
-        "detail": "new green-tier story"
-      }
-    ]
+    "priorRunAt": "2026-12-17T06:41:38.318Z",
+    "changes": []
   },
   "stories": [
+    {
+      "id": "1104253",
+      "hazardType": "FL",
+      "title": "Flood in Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "lat": -2.4975,
+      "lon": 119.3919,
+      "timeUtc": "2026-10-24T01:00:00",
+      "mag": null,
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "triageSeverity": "green",
+      "suppressed": false,
+      "reconciled": false,
+      "state": "unchanged",
+      "aliases": [
+        "1104253"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=115&eventtype=FL"
+        }
+      ],
+      "supplementary": [
+        {
+          "title": "Indonesia: Drought - Sep 2026",
+          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
+        },
+        {
+          "title": "Indonesia: Earthquake - Aug 2026",
+          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
+        }
+      ],
+      "imagery": {
+        "imageDate": "2026-10-24",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=118.6419,-3.2475,120.1419,-1.7475&t=2026-10-24",
+        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
+      }
+    },
     {
       "id": "us7000u6iq",
       "hazardType": "EQ",
@@ -79,48 +106,6 @@
       ],
       "supplementary": [],
       "imagery": null
-    },
-    {
-      "id": "1104253",
-      "hazardType": "FL",
-      "title": "Flood in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": -8.7893,
-      "lon": 117.1462,
-      "timeUtc": "2026-10-24T01:00:00",
-      "mag": null,
-      "gdacsAlert": "Green",
-      "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": false,
-      "reconciled": false,
-      "state": "new",
-      "aliases": [
-        "1104253"
-      ],
-      "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=119&eventtype=FL"
-        }
-      ],
-      "supplementary": [
-        {
-          "title": "Indonesia: Drought - Sep 2026",
-          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
-        },
-        {
-          "title": "Indonesia: Earthquake - Aug 2026",
-          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
-        }
-      ],
-      "imagery": {
-        "imageDate": "2026-10-24",
-        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=116.3962,-9.5393,117.8962,-8.0393&t=2026-10-24",
-        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
-      }
     },
     {
       "id": "us7000u6gp",
@@ -2639,10 +2624,10 @@
     {
       "id": "us6000udew",
       "hazardType": "EQ",
-      "title": "18 km SSW of Yonakuni, Japan",
+      "title": "19 km SSW of Yonakuni, Japan",
       "countries": [],
-      "lat": 24.3005,
-      "lon": 122.9622,
+      "lat": 24.2953,
+      "lon": 122.9527,
       "timeUtc": "Wed, 25 Nov 2026 10:18:45 GMT",
       "mag": 4.3,
       "gdacsAlert": null,
@@ -2666,10 +2651,10 @@
     {
       "id": "us6000udef",
       "hazardType": "EQ",
-      "title": "83 km ESE of Hengchun, Taiwan",
+      "title": "77 km ESE of Hengchun, Taiwan",
       "countries": [],
-      "lat": 21.8162,
-      "lon": 121.5241,
+      "lat": 21.8308,
+      "lon": 121.4702,
       "timeUtc": "Wed, 25 Nov 2026 08:47:16 GMT",
       "mag": 5.3,
       "gdacsAlert": null,
@@ -2857,16 +2842,16 @@
       "hazardType": "EQ",
       "title": "Banda Sea",
       "countries": [],
-      "lat": -6.6943,
-      "lon": 129.7834,
+      "lat": -6.56,
+      "lon": 129.8376,
       "timeUtc": "Tue, 24 Nov 2026 11:51:35 GMT",
-      "mag": 4.5,
+      "mag": 4.4,
       "gdacsAlert": null,
       "pagerAlert": null,
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "revised",
       "aliases": [
         "us6000ud70"
       ],
@@ -3046,9 +3031,9 @@
       "hazardType": "EQ",
       "title": "Kepulauan Babar, Indonesia",
       "countries": [],
-      "lat": -7.035,
-      "lon": 129.4851,
-      "timeUtc": "Mon, 23 Nov 2026 06:47:36 GMT",
+      "lat": -7.145,
+      "lon": 129.4598,
+      "timeUtc": "Mon, 23 Nov 2026 06:47:39 GMT",
       "mag": 4.5,
       "gdacsAlert": null,
       "pagerAlert": null,
