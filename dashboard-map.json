@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:39:14.505Z",
+  "generatedAt": "2026-12-17T06:41:38.318Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -13,7 +13,7 @@
     {
       "feed": "gdacs",
       "status": "live",
-      "detail": "1 in-scope record(s)"
+      "detail": "2 in-scope record(s)"
     },
     {
       "feed": "usgs",
@@ -27,8 +27,23 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-16T18:51:44.405Z",
-    "changes": []
+    "priorRunAt": "2026-12-17T00:39:14.505Z",
+    "changes": [
+      {
+        "kind": "deleted",
+        "storyId": "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn",
+        "title": "Indonesia: Drought - Sep 2026",
+        "hazardType": "OTHER",
+        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
+      },
+      {
+        "kind": "new",
+        "storyId": "1104253",
+        "title": "Flood in Indonesia",
+        "hazardType": "FL",
+        "detail": "new green-tier story"
+      }
+    ]
   },
   "stories": [
     {
@@ -64,6 +79,48 @@
       ],
       "supplementary": [],
       "imagery": null
+    },
+    {
+      "id": "1104253",
+      "hazardType": "FL",
+      "title": "Flood in Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "lat": -8.7893,
+      "lon": 117.1462,
+      "timeUtc": "2026-10-24T01:00:00",
+      "mag": null,
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "triageSeverity": "green",
+      "suppressed": false,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "1104253"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=119&eventtype=FL"
+        }
+      ],
+      "supplementary": [
+        {
+          "title": "Indonesia: Drought - Sep 2026",
+          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
+        },
+        {
+          "title": "Indonesia: Earthquake - Aug 2026",
+          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
+        }
+      ],
+      "imagery": {
+        "imageDate": "2026-10-24",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=116.3962,-9.5393,117.8962,-8.0393&t=2026-10-24",
+        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
+      }
     },
     {
       "id": "us7000u6gp",
@@ -134,7 +191,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u6e5"
       ],
@@ -161,7 +218,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u6bu"
       ],
@@ -188,7 +245,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u6br"
       ],
@@ -215,7 +272,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u6bq"
       ],
@@ -242,7 +299,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u69t"
       ],
@@ -269,7 +326,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u694"
       ],
@@ -2782,7 +2839,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000ueuu"
       ],
@@ -3338,11 +3395,11 @@
     {
       "id": "us6000ucij",
       "hazardType": "EQ",
-      "title": "105 km NE of Lospalos, Timor Leste",
+      "title": "102 km NE of Lospalos, Timor Leste",
       "countries": [],
-      "lat": -7.7324,
-      "lon": 127.5407,
-      "timeUtc": "Sat, 21 Nov 2026 09:42:09 GMT",
+      "lat": -7.7539,
+      "lon": 127.5256,
+      "timeUtc": "Sat, 21 Nov 2026 09:42:08 GMT",
       "mag": 6.8,
       "gdacsAlert": null,
       "pagerAlert": "green",
@@ -4308,44 +4365,6 @@
         }
       ],
       "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn",
-      "hazardType": "OTHER",
-      "title": "Indonesia: Drought - Sep 2026",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": null,
-      "lon": null,
-      "timeUtc": null,
-      "mag": null,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": false,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn"
-      ],
-      "sources": [
-        {
-          "feed": "reliefweb",
-          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
-        }
-      ],
-      "supplementary": [
-        {
-          "title": "Indonesia: Drought - Sep 2026",
-          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
-        },
-        {
-          "title": "Indonesia: Earthquake - Aug 2026",
-          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
-        }
-      ],
       "imagery": null
     },
     {
