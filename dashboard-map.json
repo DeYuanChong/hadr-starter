@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:50:55.475Z",
+  "generatedAt": "2026-12-18T22:30:06.024Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -27,7 +27,7 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-18T14:06:37.060Z",
+    "priorRunAt": "2026-12-18T18:50:55.475Z",
     "changes": []
   },
   "stories": [
@@ -89,7 +89,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": true,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us7000u74t",
         "1583234"
@@ -108,7 +108,7 @@
       "imagery": null
     },
     {
-      "id": "us7000u6yx",
+      "id": "1583169",
       "hazardType": "EQ",
       "title": "Earthquake in Indonesia",
       "countries": [
@@ -116,27 +116,21 @@
       ],
       "lat": -9.4871,
       "lon": 121.3981,
-      "timeUtc": "Fri, 18 Dec 2026 07:06:48 GMT",
-      "mag": 5.9,
+      "timeUtc": "2026-12-18T07:06:48",
+      "mag": null,
       "gdacsAlert": "Green",
-      "pagerAlert": "green",
+      "pagerAlert": null,
       "triageSeverity": "green",
       "suppressed": true,
-      "reconciled": true,
-      "state": "unchanged",
+      "reconciled": false,
+      "state": "revised",
       "aliases": [
-        "us7000u6yx",
-        "usauto7000u6yx",
         "1583169"
       ],
       "sources": [
         {
           "feed": "gdacs",
           "url": "https://www.gdacs.org/report.aspx?eventid=1583169&episodeid=1753138&eventtype=EQ"
-        },
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
         }
       ],
       "supplementary": [],
@@ -201,6 +195,34 @@
         {
           "feed": "gdacs",
           "url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=9&eventtype=FL"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "us7000u6yx",
+      "hazardType": "EQ",
+      "title": "76 km SSW of Ende, Indonesia",
+      "countries": [],
+      "lat": -9.4871,
+      "lon": 121.3981,
+      "timeUtc": "Fri, 18 Dec 2026 07:06:48 GMT",
+      "mag": 5.9,
+      "gdacsAlert": null,
+      "pagerAlert": "green",
+      "triageSeverity": "green",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "revised",
+      "aliases": [
+        "us7000u6yx",
+        "usauto7000u6yx"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
         }
       ],
       "supplementary": [],
@@ -2788,7 +2810,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000uf2w"
       ],
