@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:34:19.777Z",
+  "generatedAt": "2026-12-18T01:43:33.007Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -18,7 +18,7 @@
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "163 in-scope event(s)"
+      "detail": "155 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,7 +27,7 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-17T18:42:51.378Z",
+    "priorRunAt": "2026-12-17T22:34:19.777Z",
     "changes": []
   },
   "stories": [
@@ -206,8 +206,8 @@
       "countries": [
         "Indonesia"
       ],
-      "lat": -2.4975,
-      "lon": 119.3919,
+      "lat": -0.1322,
+      "lon": 111.0969,
       "timeUtc": "2026-10-24T01:00:00",
       "mag": null,
       "gdacsAlert": "Green",
@@ -222,13 +222,13 @@
       "sources": [
         {
           "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=115&eventtype=FL"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=121&eventtype=FL"
         }
       ],
       "supplementary": [],
       "imagery": {
         "imageDate": "2026-10-24",
-        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=118.6419,-3.2475,120.1419,-1.7475&t=2026-10-24",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=110.3469,-0.8822,111.8469,0.6178&t=2026-10-24",
         "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
       }
     },
@@ -2760,7 +2760,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000uf2u"
       ],
@@ -4364,222 +4364,6 @@
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udg5"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tyum",
-      "hazardType": "EQ",
-      "title": "25 km W of Palauig, Philippines",
-      "countries": [],
-      "lat": 15.4388,
-      "lon": 119.6648,
-      "timeUtc": "Tue, 17 Nov 2026 20:12:28 GMT",
-      "mag": 4.4,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tyum"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyum"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000uda0",
-      "hazardType": "EQ",
-      "title": "165 km W of Tual, Indonesia",
-      "countries": [],
-      "lat": -5.5676,
-      "lon": 131.2603,
-      "timeUtc": "Tue, 17 Nov 2026 15:28:33 GMT",
-      "mag": 4.2,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000uda0"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uda0"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tys6",
-      "hazardType": "EQ",
-      "title": "151 km NE of Lospalos, Timor Leste",
-      "countries": [],
-      "lat": -7.5203,
-      "lon": 127.9346,
-      "timeUtc": "Tue, 17 Nov 2026 11:15:26 GMT",
-      "mag": 4.2,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tys6"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tys6"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000ud9v",
-      "hazardType": "EQ",
-      "title": "265 km WSW of Tual, Indonesia",
-      "countries": [],
-      "lat": -6.1231,
-      "lon": 130.4077,
-      "timeUtc": "Tue, 17 Nov 2026 10:06:18 GMT",
-      "mag": 4.2,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ud9v"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud9v"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000ud9s",
-      "hazardType": "EQ",
-      "title": "5 km SW of Pilar, Philippines",
-      "countries": [],
-      "lat": 9.8379,
-      "lon": 126.0623,
-      "timeUtc": "Tue, 17 Nov 2026 02:52:27 GMT",
-      "mag": 4.3,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ud9s"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud9s"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000ud9q",
-      "hazardType": "EQ",
-      "title": "11 km ESE of Union, Philippines",
-      "countries": [],
-      "lat": 9.7091,
-      "lon": 126.2003,
-      "timeUtc": "Tue, 17 Nov 2026 02:01:04 GMT",
-      "mag": 4.4,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ud9q"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud9q"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us7000tyq0",
-      "hazardType": "EQ",
-      "title": "132 km WSW of Tual, Indonesia",
-      "countries": [],
-      "lat": -6.0751,
-      "lon": 131.6398,
-      "timeUtc": "Tue, 17 Nov 2026 01:11:06 GMT",
-      "mag": 4.5,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000tyq0"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyq0"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000ud9n",
-      "hazardType": "EQ",
-      "title": "78 km NE of Ruteng, Indonesia",
-      "countries": [],
-      "lat": -8.1579,
-      "lon": 121.013,
-      "timeUtc": "Tue, 17 Nov 2026 00:49:16 GMT",
-      "mag": 4.4,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ud9n"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud9n"
         }
       ],
       "supplementary": [],
