@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:06:37.060Z",
+  "generatedAt": "2026-12-18T18:50:55.475Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -13,12 +13,12 @@
     {
       "feed": "gdacs",
       "status": "live",
-      "detail": "4 in-scope record(s)"
+      "detail": "5 in-scope record(s)"
     },
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "157 in-scope event(s)"
+      "detail": "159 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,51 +27,8 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-18T07:20:59.361Z",
-    "changes": [
-      {
-        "kind": "deleted",
-        "storyId": "1018545",
-        "title": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
-        "hazardType": "DR",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "deleted",
-        "storyId": "1027462",
-        "title": "Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam",
-        "hazardType": "DR",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "deleted",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr",
-        "title": "Myanmar: Floods - Jun 2026 (fixture)",
-        "hazardType": "OTHER",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "new",
-        "storyId": "1104325",
-        "title": "Flood in Ecuador, Indonesia",
-        "hazardType": "FL",
-        "detail": "new green-tier story"
-      },
-      {
-        "kind": "new",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl",
-        "title": "Philippines: Floods - Aug 2026",
-        "hazardType": "OTHER",
-        "detail": "new no alert-tier story"
-      },
-      {
-        "kind": "new",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr",
-        "title": "Myanmar: Floods - Jul 2026",
-        "hazardType": "OTHER",
-        "detail": "new no alert-tier story"
-      }
-    ]
+    "priorRunAt": "2026-12-18T14:06:37.060Z",
+    "changes": []
   },
   "stories": [
     {
@@ -81,8 +38,8 @@
       "countries": [
         "Indonesia"
       ],
-      "lat": -1.707,
-      "lon": 102.714,
+      "lat": -0.5828,
+      "lon": 100.6133,
       "timeUtc": "2026-10-24T01:00:00",
       "mag": null,
       "gdacsAlert": "Green",
@@ -97,7 +54,7 @@
       "sources": [
         {
           "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=133&eventtype=FL"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=120&eventtype=FL"
         }
       ],
       "supplementary": [
@@ -112,9 +69,43 @@
       ],
       "imagery": {
         "imageDate": "2026-10-24",
-        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=101.964,-2.457,103.464,-0.957&t=2026-10-24",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=99.8633,-1.3328,101.3633,0.1672&t=2026-10-24",
         "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
       }
+    },
+    {
+      "id": "us7000u74t",
+      "hazardType": "EQ",
+      "title": "Earthquake in Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "lat": 0.256,
+      "lon": 121.9855,
+      "timeUtc": "Fri, 18 Dec 2026 18:03:22 GMT",
+      "mag": 4.5,
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "triageSeverity": "green",
+      "suppressed": true,
+      "reconciled": true,
+      "state": "new",
+      "aliases": [
+        "us7000u74t",
+        "1583234"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1583234&episodeid=1753209&eventtype=EQ"
+        },
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
     },
     {
       "id": "us7000u6yx",
@@ -132,7 +123,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": true,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us7000u6yx",
         "usauto7000u6yx",
@@ -167,7 +158,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": true,
-      "state": "escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u6xp",
         "1583137"
@@ -193,8 +184,8 @@
         "Ecuador",
         "Indonesia"
       ],
-      "lat": -6.246,
-      "lon": 106.9942,
+      "lat": 2.1924,
+      "lon": 99.3812,
       "timeUtc": "2026-12-16T01:00:00",
       "mag": null,
       "gdacsAlert": "Green",
@@ -202,14 +193,14 @@
       "triageSeverity": "green",
       "suppressed": false,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "1104325"
       ],
       "sources": [
         {
           "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=4&eventtype=FL"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=9&eventtype=FL"
         }
       ],
       "supplementary": [],
@@ -2784,6 +2775,33 @@
       "imagery": null
     },
     {
+      "id": "us6000uf2w",
+      "hazardType": "EQ",
+      "title": "81 km SW of Labuan, Indonesia",
+      "countries": [],
+      "lat": -6.8566,
+      "lon": 105.2746,
+      "timeUtc": "Wed, 25 Nov 2026 18:29:58 GMT",
+      "mag": 4.2,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us6000uf2w"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf2w"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us6000uf2u",
       "hazardType": "EQ",
       "title": "245 km SSW of Banjar, Indonesia",
@@ -4422,7 +4440,7 @@
       "triageSeverity": "none",
       "suppressed": false,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl"
       ],
@@ -4456,7 +4474,7 @@
       "triageSeverity": "none",
       "suppressed": false,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr"
       ],
