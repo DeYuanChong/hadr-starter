@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:57:04.534Z",
+  "generatedAt": "2026-12-19T13:06:06.205Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -22,19 +22,26 @@
     },
     {
       "feed": "reliefweb",
-      "status": "fixture",
-      "detail": "live unavailable (HTTP 406 Not Acceptable); fixture"
+      "status": "live",
+      "detail": "live RSS"
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-19T01:37:06.692Z",
+    "priorRunAt": "2026-12-19T06:57:04.534Z",
     "changes": [
       {
-        "kind": "new",
+        "kind": "deleted",
         "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr",
         "title": "Myanmar: Floods - Jun 2026 (fixture)",
         "hazardType": "OTHER",
-        "detail": "new no alert-tier story"
+        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
+      },
+      {
+        "kind": "deleted",
+        "storyId": "reliefweb:https://reliefweb.int/disaster/dr-2026-000178-idn",
+        "title": "Indonesia: Drought - Sep 2026",
+        "hazardType": "OTHER",
+        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
       }
     ]
   },
@@ -55,7 +62,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": true,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us7000u78j",
         "usauto7000u78j",
@@ -75,7 +82,7 @@
       "imagery": null
     },
     {
-      "id": "us7000u789",
+      "id": "1583309",
       "hazardType": "EQ",
       "title": "Earthquake in Myanmar",
       "countries": [
@@ -83,26 +90,21 @@
       ],
       "lat": 16.9002,
       "lon": 95.6609,
-      "timeUtc": "Sat, 19 Dec 2026 04:00:35 GMT",
-      "mag": 4.6,
+      "timeUtc": "2026-12-19T04:00:35",
+      "mag": null,
       "gdacsAlert": "Green",
       "pagerAlert": null,
       "triageSeverity": "green",
       "suppressed": true,
-      "reconciled": true,
-      "state": "new",
+      "reconciled": false,
+      "state": "unchanged",
       "aliases": [
-        "us7000u789",
         "1583309"
       ],
       "sources": [
         {
           "feed": "gdacs",
           "url": "https://www.gdacs.org/report.aspx?eventid=1583309&episodeid=1753296&eventtype=EQ"
-        },
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789"
         }
       ],
       "supplementary": [],
@@ -134,7 +136,16 @@
           "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=120&eventtype=FL"
         }
       ],
-      "supplementary": [],
+      "supplementary": [
+        {
+          "title": "Indonesia: Drought - Sep 2026",
+          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
+        },
+        {
+          "title": "Indonesia: Earthquake - Aug 2026",
+          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
+        }
+      ],
       "imagery": {
         "imageDate": "2026-10-24",
         "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=99.8633,-1.3328,101.3633,0.1672&t=2026-10-24",
@@ -157,7 +168,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": true,
-      "state": "escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u74t",
         "1583234"
@@ -191,7 +202,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": true,
-      "state": "revised",
+      "state": "unchanged",
       "aliases": [
         "us7000u6yx",
         "usauto7000u6yx",
@@ -226,7 +237,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": true,
-      "state": "escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u6xp",
         "1583137"
@@ -252,8 +263,8 @@
         "Ecuador",
         "Indonesia"
       ],
-      "lat": 2.1924,
-      "lon": 99.3812,
+      "lat": -7.4628,
+      "lon": 112.4331,
       "timeUtc": "2026-12-16T01:00:00",
       "mag": null,
       "gdacsAlert": "Green",
@@ -268,7 +279,34 @@
       "sources": [
         {
           "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=9&eventtype=FL"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "us7000u789",
+      "hazardType": "EQ",
+      "title": "16 km S of Nyaungdon, Burma (Myanmar)",
+      "countries": [],
+      "lat": 16.9002,
+      "lon": 95.6609,
+      "timeUtc": "Sat, 19 Dec 2026 04:00:35 GMT",
+      "mag": 4.6,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "de-escalated",
+      "aliases": [
+        "us7000u789"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789"
         }
       ],
       "supplementary": [],
@@ -4168,9 +4206,43 @@
       "imagery": null
     },
     {
-      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr",
+      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl",
       "hazardType": "OTHER",
-      "title": "Myanmar: Floods - Jun 2026 (fixture)",
+      "title": "Philippines: Floods - Aug 2026",
+      "countries": [
+        "Philippines"
+      ],
+      "lat": null,
+      "lon": null,
+      "timeUtc": null,
+      "mag": null,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": false,
+      "reconciled": false,
+      "state": "unchanged",
+      "aliases": [
+        "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl"
+      ],
+      "sources": [
+        {
+          "feed": "reliefweb",
+          "url": "https://reliefweb.int/disaster/fl-2026-000169-phl"
+        }
+      ],
+      "supplementary": [
+        {
+          "title": "Philippines: Floods - Aug 2026",
+          "url": "https://reliefweb.int/disaster/fl-2026-000169-phl"
+        }
+      ],
+      "imagery": null
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr",
+      "hazardType": "OTHER",
+      "title": "Myanmar: Floods - Jul 2026",
       "countries": [
         "Myanmar"
       ],
@@ -4183,20 +4255,20 @@
       "triageSeverity": "none",
       "suppressed": false,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
-        "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr"
+        "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr"
       ],
       "sources": [
         {
           "feed": "reliefweb",
-          "url": "https://reliefweb.int/disaster/fl-2026-000104-mmr"
+          "url": "https://reliefweb.int/disaster/fl-2026-000141-mmr"
         }
       ],
       "supplementary": [
         {
-          "title": "Myanmar: Floods - Jun 2026 (fixture)",
-          "url": "https://reliefweb.int/disaster/fl-2026-000104-mmr"
+          "title": "Myanmar: Floods - Jul 2026",
+          "url": "https://reliefweb.int/disaster/fl-2026-000141-mmr"
         }
       ],
       "imagery": null
