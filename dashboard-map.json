@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:29:47.208Z",
+  "generatedAt": "2026-12-19T23:26:08.177Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -18,7 +18,7 @@
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "152 in-scope event(s)"
+      "detail": "154 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,16 +27,8 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-19T17:35:02.329Z",
-    "changes": [
-      {
-        "kind": "deleted",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr",
-        "title": "Myanmar: Floods - Jun 2026 (fixture)",
-        "hazardType": "OTHER",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      }
-    ]
+    "priorRunAt": "2026-12-19T20:29:47.208Z",
+    "changes": []
   },
   "stories": [
     {
@@ -90,7 +82,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": true,
-      "state": "escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u789",
         "1583309"
@@ -1017,6 +1009,33 @@
       "imagery": null
     },
     {
+      "id": "us7000u730",
+      "hazardType": "EQ",
+      "title": "185 km NW of Tobelo, Indonesia",
+      "countries": [],
+      "lat": 2.7157,
+      "lon": 126.6585,
+      "timeUtc": "Sat, 12 Dec 2026 01:17:43 GMT",
+      "mag": 4.4,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us7000u730"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u730"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us7000u5m4",
       "hazardType": "EQ",
       "title": "120 km SSE of Sarangani, Philippines",
@@ -1530,13 +1549,40 @@
       "imagery": null
     },
     {
+      "id": "us7000u5nr",
+      "hazardType": "EQ",
+      "title": "153 km ENE of Aras-asan, Philippines",
+      "countries": [],
+      "lat": 9.3132,
+      "lon": 127.6426,
+      "timeUtc": "Sun, 06 Dec 2026 16:21:20 GMT",
+      "mag": 4.4,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us7000u5nr"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5nr"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us6000ug40",
       "hazardType": "EQ",
-      "title": "52 km NNW of Pante Makasar, Timor Leste",
+      "title": "54 km NNW of Pante Makasar, Timor Leste",
       "countries": [],
-      "lat": -8.7882,
-      "lon": 124.1377,
-      "timeUtc": "Sun, 06 Dec 2026 13:50:44 GMT",
+      "lat": -8.745,
+      "lon": 124.2024,
+      "timeUtc": "Sun, 06 Dec 2026 13:50:43 GMT",
       "mag": 4.6,
       "gdacsAlert": null,
       "pagerAlert": null,
@@ -2165,7 +2211,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000ufpg"
       ],
@@ -2192,7 +2238,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000ufph"
       ],
