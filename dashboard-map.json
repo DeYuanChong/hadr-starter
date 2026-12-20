@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:24:36.485Z",
+  "generatedAt": "2026-12-20T14:46:47.930Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -13,12 +13,12 @@
     {
       "feed": "gdacs",
       "status": "live",
-      "detail": "4 in-scope record(s)"
+      "detail": "5 in-scope record(s)"
     },
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "149 in-scope event(s)"
+      "detail": "150 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,21 +27,21 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-20T02:17:34.945Z",
+    "priorRunAt": "2026-12-20T08:24:36.485Z",
     "changes": []
   },
   "stories": [
     {
-      "id": "us7000u7df",
+      "id": "us7000u7e5",
       "hazardType": "EQ",
       "title": "Earthquake in Indonesia",
       "countries": [
         "Indonesia"
       ],
-      "lat": -5.3676,
-      "lon": 130.3766,
-      "timeUtc": "Sun, 20 Dec 2026 04:49:09 GMT",
-      "mag": 4.6,
+      "lat": 0.5122,
+      "lon": 126.098,
+      "timeUtc": "Sun, 20 Dec 2026 08:16:55 GMT",
+      "mag": 4.9,
       "gdacsAlert": "Green",
       "pagerAlert": null,
       "triageSeverity": "green",
@@ -49,21 +49,92 @@
       "reconciled": true,
       "state": "new",
       "aliases": [
-        "us7000u7df",
+        "us7000u7e5",
+        "1583491"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1583491&episodeid=1753505&eventtype=EQ"
+        },
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "1583477",
+      "hazardType": "EQ",
+      "title": "Earthquake in Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "lat": -5.3676,
+      "lon": 130.3766,
+      "timeUtc": "2026-12-20T04:49:09",
+      "mag": null,
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "triageSeverity": "green",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "unchanged",
+      "aliases": [
         "1583477"
       ],
       "sources": [
         {
           "feed": "gdacs",
           "url": "https://www.gdacs.org/report.aspx?eventid=1583477&episodeid=1753487&eventtype=EQ"
-        },
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df"
         }
       ],
       "supplementary": [],
       "imagery": null
+    },
+    {
+      "id": "1104253",
+      "hazardType": "FL",
+      "title": "Flood in Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "lat": -0.5828,
+      "lon": 100.6133,
+      "timeUtc": "2026-10-24T01:00:00",
+      "mag": null,
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "triageSeverity": "green",
+      "suppressed": false,
+      "reconciled": false,
+      "state": "unchanged",
+      "aliases": [
+        "1104253"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=120&eventtype=FL"
+        }
+      ],
+      "supplementary": [
+        {
+          "title": "Indonesia: Drought - Sep 2026",
+          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
+        },
+        {
+          "title": "Indonesia: Earthquake - Aug 2026",
+          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
+        }
+      ],
+      "imagery": {
+        "imageDate": "2026-10-24",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=99.8633,-1.3328,101.3633,0.1672&t=2026-10-24",
+        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
+      }
     },
     {
       "id": "us7000u78j",
@@ -135,46 +206,31 @@
       "imagery": null
     },
     {
-      "id": "1104253",
-      "hazardType": "FL",
-      "title": "Flood in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": -8.7893,
-      "lon": 117.1462,
-      "timeUtc": "2026-10-24T01:00:00",
-      "mag": null,
-      "gdacsAlert": "Green",
+      "id": "us7000u7df",
+      "hazardType": "EQ",
+      "title": "264 km W of Tual, Indonesia",
+      "countries": [],
+      "lat": -5.3676,
+      "lon": 130.3766,
+      "timeUtc": "Sun, 20 Dec 2026 04:49:09 GMT",
+      "mag": 4.6,
+      "gdacsAlert": null,
       "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": false,
+      "triageSeverity": "none",
+      "suppressed": true,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "de-escalated",
       "aliases": [
-        "1104253"
+        "us7000u7df"
       ],
       "sources": [
         {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=116&eventtype=FL"
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df"
         }
       ],
-      "supplementary": [
-        {
-          "title": "Indonesia: Drought - Sep 2026",
-          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
-        },
-        {
-          "title": "Indonesia: Earthquake - Aug 2026",
-          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
-        }
-      ],
-      "imagery": {
-        "imageDate": "2026-10-24",
-        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=116.3962,-9.5393,117.8962,-8.0393&t=2026-10-24",
-        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
-      }
+      "supplementary": [],
+      "imagery": null
     },
     {
       "id": "us7000u75j",
@@ -802,10 +858,10 @@
     {
       "id": "us7000u5yi",
       "hazardType": "EQ",
-      "title": "83 km SSE of Amahai, Indonesia",
+      "title": "69 km SSE of Amahai, Indonesia",
       "countries": [],
-      "lat": -4.0636,
-      "lon": 129.1467,
+      "lat": -3.883,
+      "lon": 129.231,
       "timeUtc": "Sun, 13 Dec 2026 06:06:38 GMT",
       "mag": 4.5,
       "gdacsAlert": null,
@@ -910,18 +966,18 @@
     {
       "id": "us7000u5ua",
       "hazardType": "EQ",
-      "title": "199 km NW of Tobelo, Indonesia",
+      "title": "187 km NW of Tobelo, Indonesia",
       "countries": [],
-      "lat": 2.803,
-      "lon": 126.5693,
-      "timeUtc": "Sat, 12 Dec 2026 11:20:40 GMT",
-      "mag": 5.4,
+      "lat": 2.7506,
+      "lon": 126.6628,
+      "timeUtc": "Sat, 12 Dec 2026 11:20:38 GMT",
+      "mag": 5.5,
       "gdacsAlert": null,
       "pagerAlert": "green",
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "revised",
       "aliases": [
         "us7000u5ua"
       ],
@@ -937,18 +993,18 @@
     {
       "id": "us7000u5u2",
       "hazardType": "EQ",
-      "title": "12 km ESE of Bukid, Philippines",
+      "title": "9 km SSE of Bukid, Philippines",
       "countries": [],
-      "lat": 5.5154,
-      "lon": 125.4989,
+      "lat": 5.4958,
+      "lon": 125.4495,
       "timeUtc": "Sat, 12 Dec 2026 09:27:47 GMT",
-      "mag": 4.9,
+      "mag": 5,
       "gdacsAlert": null,
       "pagerAlert": null,
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "revised",
       "aliases": [
         "us7000u5u2"
       ],
@@ -1164,7 +1220,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us7000u6v0"
       ],
