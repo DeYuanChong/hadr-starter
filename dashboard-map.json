@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:55:07.285Z",
+  "generatedAt": "2026-12-20T22:15:52.014Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -27,7 +27,7 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-20T14:46:47.930Z",
+    "priorRunAt": "2026-12-20T18:55:07.285Z",
     "changes": []
   },
   "stories": [
@@ -66,7 +66,7 @@
       "imagery": null
     },
     {
-      "id": "1583477",
+      "id": "us7000u7df",
       "hazardType": "EQ",
       "title": "Earthquake in Indonesia",
       "countries": [
@@ -74,21 +74,26 @@
       ],
       "lat": -5.3676,
       "lon": 130.3766,
-      "timeUtc": "2026-12-20T04:49:09",
-      "mag": null,
+      "timeUtc": "Sun, 20 Dec 2026 04:49:09 GMT",
+      "mag": 4.6,
       "gdacsAlert": "Green",
       "pagerAlert": null,
       "triageSeverity": "green",
       "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
+      "reconciled": true,
+      "state": "escalated",
       "aliases": [
+        "us7000u7df",
         "1583477"
       ],
       "sources": [
         {
           "feed": "gdacs",
           "url": "https://www.gdacs.org/report.aspx?eventid=1583477&episodeid=1753487&eventtype=EQ"
+        },
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df"
         }
       ],
       "supplementary": [],
@@ -101,8 +106,8 @@
       "countries": [
         "Indonesia"
       ],
-      "lat": -6.242,
-      "lon": 106.7835,
+      "lat": -0.5828,
+      "lon": 100.6133,
       "timeUtc": "2026-10-24T01:00:00",
       "mag": null,
       "gdacsAlert": "Green",
@@ -117,7 +122,7 @@
       "sources": [
         {
           "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=126&eventtype=FL"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=120&eventtype=FL"
         }
       ],
       "supplementary": [
@@ -132,36 +137,9 @@
       ],
       "imagery": {
         "imageDate": "2026-10-24",
-        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=106.0335,-6.992,107.5335,-5.492&t=2026-10-24",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=99.8633,-1.3328,101.3633,0.1672&t=2026-10-24",
         "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
       }
-    },
-    {
-      "id": "us7000u7df",
-      "hazardType": "EQ",
-      "title": "264 km W of Tual, Indonesia",
-      "countries": [],
-      "lat": -5.3676,
-      "lon": 130.3766,
-      "timeUtc": "Sun, 20 Dec 2026 04:49:09 GMT",
-      "mag": 4.6,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us7000u7df"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
     },
     {
       "id": "us7000u78j",
@@ -177,7 +155,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": false,
-      "state": "revised",
+      "state": "unchanged",
       "aliases": [
         "us7000u78j",
         "usauto7000u78j"
@@ -205,7 +183,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u789"
       ],
@@ -2260,7 +2238,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000ugsa"
       ],
