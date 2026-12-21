@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:15:52.014Z",
+  "generatedAt": "2026-12-21T01:21:07.040Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -18,7 +18,7 @@
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "151 in-scope event(s)"
+      "detail": "146 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,7 +27,7 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-20T18:55:07.285Z",
+    "priorRunAt": "2026-12-20T22:15:52.014Z",
     "changes": []
   },
   "stories": [
@@ -81,7 +81,7 @@
       "triageSeverity": "green",
       "suppressed": true,
       "reconciled": true,
-      "state": "escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u7df",
         "1583477"
@@ -140,6 +140,33 @@
         "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=99.8633,-1.3328,101.3633,0.1672&t=2026-10-24",
         "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
       }
+    },
+    {
+      "id": "us7000u7hy",
+      "hazardType": "EQ",
+      "title": "Banda Sea",
+      "countries": [],
+      "lat": -6.429,
+      "lon": 129.1208,
+      "timeUtc": "Sun, 20 Dec 2026 22:33:45 GMT",
+      "mag": 4.4,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us7000u7hy"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7hy"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
     },
     {
       "id": "us7000u78j",
@@ -768,18 +795,18 @@
     {
       "id": "us7000u61x",
       "hazardType": "EQ",
-      "title": "21 km ENE of Bagacay, Philippines",
+      "title": "22 km ENE of Bagacay, Philippines",
       "countries": [],
-      "lat": 13.0392,
-      "lon": 124.3263,
-      "timeUtc": "Sun, 13 Dec 2026 22:03:37 GMT",
-      "mag": 4.6,
+      "lat": 13.0293,
+      "lon": 124.3419,
+      "timeUtc": "Sun, 13 Dec 2026 22:03:36 GMT",
+      "mag": 4.5,
       "gdacsAlert": null,
       "pagerAlert": null,
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "revised",
       "aliases": [
         "us7000u61x"
       ],
@@ -4004,168 +4031,6 @@
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udxb"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000udr9",
-      "hazardType": "EQ",
-      "title": "54 km NNE of Ruteng, Indonesia",
-      "countries": [],
-      "lat": -8.1327,
-      "lon": 120.5732,
-      "timeUtc": "Fri, 20 Nov 2026 22:16:06 GMT",
-      "mag": 4.3,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000udr9"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udr9"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000udr6",
-      "hazardType": "EQ",
-      "title": "279 km ENE of Lospalos, Timor Leste",
-      "countries": [],
-      "lat": -7.1788,
-      "lon": 129.142,
-      "timeUtc": "Fri, 20 Nov 2026 20:39:51 GMT",
-      "mag": 4.4,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000udr6"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udr6"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000udr4",
-      "hazardType": "EQ",
-      "title": "67 km SSE of Pelabuhanratu, Indonesia",
-      "countries": [],
-      "lat": -7.5337,
-      "lon": 106.8239,
-      "timeUtc": "Fri, 20 Nov 2026 17:50:27 GMT",
-      "mag": 4.1,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000udr4"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udr4"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000ucax",
-      "hazardType": "EQ",
-      "title": "118 km NNE of Lospalos, Timor Leste",
-      "countries": [],
-      "lat": -7.5961,
-      "lon": 127.5361,
-      "timeUtc": "Fri, 20 Nov 2026 16:41:15 GMT",
-      "mag": 4.4,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ucax"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucax"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000uc96",
-      "hazardType": "EQ",
-      "title": "17 km W of Sarangani, Philippines",
-      "countries": [],
-      "lat": 5.4146,
-      "lon": 125.3096,
-      "timeUtc": "Fri, 20 Nov 2026 13:09:04 GMT",
-      "mag": 5.2,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000uc96"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc96"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000uc6n",
-      "hazardType": "EQ",
-      "title": "166 km N of Baukau, Timor Leste",
-      "countries": [],
-      "lat": -6.9684,
-      "lon": 126.5438,
-      "timeUtc": "Fri, 20 Nov 2026 06:01:56 GMT",
-      "mag": 4.5,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000uc6n"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc6n"
         }
       ],
       "supplementary": [],
