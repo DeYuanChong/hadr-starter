@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:22:42.010Z",
+  "generatedAt": "2026-12-22T11:59:57.591Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -13,12 +13,12 @@
     {
       "feed": "gdacs",
       "status": "live",
-      "detail": "2 in-scope record(s)"
+      "detail": "5 in-scope record(s)"
     },
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "142 in-scope event(s)"
+      "detail": "143 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,10 +27,203 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-21T23:39:34.314Z",
-    "changes": []
+    "priorRunAt": "2026-12-22T04:22:42.010Z",
+    "changes": [
+      {
+        "kind": "deleted",
+        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl",
+        "title": "Philippines: Floods - Aug 2026",
+        "hazardType": "OTHER",
+        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
+      },
+      {
+        "kind": "deleted",
+        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr",
+        "title": "Myanmar: Floods - Jul 2026",
+        "hazardType": "OTHER",
+        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
+      },
+      {
+        "kind": "new",
+        "storyId": "1027462",
+        "title": "Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
+        "hazardType": "DR",
+        "detail": "new green-tier story"
+      },
+      {
+        "kind": "new",
+        "storyId": "1018545",
+        "title": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
+        "hazardType": "DR",
+        "detail": "new orange-tier story"
+      }
+    ]
   },
   "stories": [
+    {
+      "id": "us7000u7v7",
+      "hazardType": "EQ",
+      "title": "Earthquake in Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "lat": -6.0516,
+      "lon": 104.4741,
+      "timeUtc": "Tue, 22 Dec 2026 09:30:13 GMT",
+      "mag": 5,
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "triageSeverity": "green",
+      "suppressed": true,
+      "reconciled": true,
+      "state": "new",
+      "aliases": [
+        "us7000u7v7",
+        "1583826"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1583826&episodeid=1753865&eventtype=EQ"
+        },
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
+      "id": "1027462",
+      "hazardType": "DR",
+      "title": "Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
+      "countries": [
+        "Bangladesh",
+        "Bhutan",
+        "China",
+        "India",
+        "Myanmar",
+        "Nepal",
+        "Thailand"
+      ],
+      "lat": 25.969,
+      "lon": 97.496,
+      "timeUtc": "2026-05-21T00:00:00",
+      "mag": null,
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "triageSeverity": "green",
+      "suppressed": false,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "1027462"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=6&eventtype=DR"
+        }
+      ],
+      "supplementary": [
+        {
+          "title": "Myanmar: Floods - Jul 2026",
+          "url": "https://reliefweb.int/disaster/fl-2026-000141-mmr"
+        }
+      ],
+      "imagery": {
+        "imageDate": "2026-05-21",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=94.496,22.969,100.496,28.969&t=2026-05-21",
+        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
+      }
+    },
+    {
+      "id": "1018545",
+      "hazardType": "DR",
+      "title": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
+      "countries": [
+        "Brunei",
+        "Indonesia",
+        "Cambodia",
+        "Laos",
+        "Malaysia",
+        "Papua New Guinea",
+        "Philippines",
+        "Vietnam"
+      ],
+      "lat": 13.746,
+      "lon": 107.999,
+      "timeUtc": "2026-03-21T00:00:00",
+      "mag": null,
+      "gdacsAlert": "Orange",
+      "pagerAlert": null,
+      "triageSeverity": "orange",
+      "suppressed": false,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "1018545"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=24&eventtype=DR"
+        }
+      ],
+      "supplementary": [
+        {
+          "title": "Indonesia: Drought - Sep 2026",
+          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
+        },
+        {
+          "title": "Philippines: Floods - Aug 2026",
+          "url": "https://reliefweb.int/disaster/fl-2026-000169-phl"
+        },
+        {
+          "title": "Indonesia: Earthquake - Aug 2026",
+          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
+        }
+      ],
+      "imagery": {
+        "imageDate": "2026-03-21",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=104.999,10.746,110.999,16.746&t=2026-03-21",
+        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
+      }
+    },
+    {
+      "id": "1104253",
+      "hazardType": "FL",
+      "title": "Flood in Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "lat": -0.5828,
+      "lon": 100.6133,
+      "timeUtc": "2026-10-24T01:00:00",
+      "mag": null,
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "triageSeverity": "green",
+      "suppressed": false,
+      "reconciled": false,
+      "state": "unchanged",
+      "aliases": [
+        "1104253"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=156&eventtype=FL"
+        }
+      ],
+      "supplementary": [],
+      "imagery": {
+        "imageDate": "2026-10-24",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=99.8633,-1.3328,101.3633,0.1672&t=2026-10-24",
+        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
+      }
+    },
     {
       "id": "us7000u7nf",
       "hazardType": "EQ",
@@ -64,48 +257,6 @@
       ],
       "supplementary": [],
       "imagery": null
-    },
-    {
-      "id": "1104253",
-      "hazardType": "FL",
-      "title": "Flood in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": -6.242,
-      "lon": 106.7835,
-      "timeUtc": "2026-10-24T01:00:00",
-      "mag": null,
-      "gdacsAlert": "Green",
-      "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": false,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "1104253"
-      ],
-      "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=126&eventtype=FL"
-        }
-      ],
-      "supplementary": [
-        {
-          "title": "Indonesia: Drought - Sep 2026",
-          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
-        },
-        {
-          "title": "Indonesia: Earthquake - Aug 2026",
-          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
-        }
-      ],
-      "imagery": {
-        "imageDate": "2026-10-24",
-        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=106.0335,-6.992,107.5335,-5.492&t=2026-10-24",
-        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
-      }
     },
     {
       "id": "us7000u7hy",
@@ -3917,74 +4068,6 @@
         }
       ],
       "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl",
-      "hazardType": "OTHER",
-      "title": "Philippines: Floods - Aug 2026",
-      "countries": [
-        "Philippines"
-      ],
-      "lat": null,
-      "lon": null,
-      "timeUtc": null,
-      "mag": null,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": false,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl"
-      ],
-      "sources": [
-        {
-          "feed": "reliefweb",
-          "url": "https://reliefweb.int/disaster/fl-2026-000169-phl"
-        }
-      ],
-      "supplementary": [
-        {
-          "title": "Philippines: Floods - Aug 2026",
-          "url": "https://reliefweb.int/disaster/fl-2026-000169-phl"
-        }
-      ],
-      "imagery": null
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr",
-      "hazardType": "OTHER",
-      "title": "Myanmar: Floods - Jul 2026",
-      "countries": [
-        "Myanmar"
-      ],
-      "lat": null,
-      "lon": null,
-      "timeUtc": null,
-      "mag": null,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": false,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr"
-      ],
-      "sources": [
-        {
-          "feed": "reliefweb",
-          "url": "https://reliefweb.int/disaster/fl-2026-000141-mmr"
-        }
-      ],
-      "supplementary": [
-        {
-          "title": "Myanmar: Floods - Jul 2026",
-          "url": "https://reliefweb.int/disaster/fl-2026-000141-mmr"
-        }
-      ],
       "imagery": null
     }
   ]
