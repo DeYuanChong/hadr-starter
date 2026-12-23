@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:49:36.867Z",
+  "generatedAt": "2026-12-23T12:44:38.759Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -18,7 +18,7 @@
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "148 in-scope event(s)"
+      "detail": "149 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,37 +27,8 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-22T23:52:58.796Z",
-    "changes": [
-      {
-        "kind": "deleted",
-        "storyId": "1018545",
-        "title": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
-        "hazardType": "DR",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "deleted",
-        "storyId": "1027462",
-        "title": "Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
-        "hazardType": "DR",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "new",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl",
-        "title": "Philippines: Floods - Aug 2026",
-        "hazardType": "OTHER",
-        "detail": "new no alert-tier story"
-      },
-      {
-        "kind": "new",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr",
-        "title": "Myanmar: Floods - Jul 2026",
-        "hazardType": "OTHER",
-        "detail": "new no alert-tier story"
-      }
-    ]
+    "priorRunAt": "2026-12-23T05:49:36.867Z",
+    "changes": []
   },
   "stories": [
     {
@@ -101,8 +72,8 @@
       "countries": [
         "Indonesia"
       ],
-      "lat": -0.5828,
-      "lon": 100.6133,
+      "lat": -7.3032,
+      "lon": 110.0044,
       "timeUtc": "2026-10-24T01:00:00",
       "mag": null,
       "gdacsAlert": "Green",
@@ -117,7 +88,7 @@
       "sources": [
         {
           "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=156&eventtype=FL"
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=152&eventtype=FL"
         }
       ],
       "supplementary": [
@@ -132,7 +103,7 @@
       ],
       "imagery": {
         "imageDate": "2026-10-24",
-        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=99.8633,-1.3328,101.3633,0.1672&t=2026-10-24",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=109.2544,-8.0532,110.7544,-6.5532&t=2026-10-24",
         "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
       }
     },
@@ -171,6 +142,33 @@
       "imagery": null
     },
     {
+      "id": "us7000u821",
+      "hazardType": "EQ",
+      "title": "262 km ENE of Lospalos, Timor Leste",
+      "countries": [],
+      "lat": -7.2727,
+      "lon": 129.0201,
+      "timeUtc": "Wed, 23 Dec 2026 09:26:30 GMT",
+      "mag": 4.3,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us7000u821"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u821"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
+    {
       "id": "us7000u80r",
       "hazardType": "EQ",
       "title": "Bonin Islands, Japan region",
@@ -184,7 +182,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us7000u80r"
       ],
@@ -889,7 +887,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us7000u7mw"
       ],
@@ -2402,7 +2400,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000uh85"
       ],
@@ -3417,11 +3415,11 @@
     {
       "id": "us6000udm8",
       "hazardType": "EQ",
-      "title": "204 km S of Taliwang, Indonesia",
+      "title": "202 km SSE of Taliwang, Indonesia",
       "countries": [],
-      "lat": -10.5618,
-      "lon": 117.1955,
-      "timeUtc": "Thu, 26 Nov 2026 09:08:40 GMT",
+      "lat": -10.5365,
+      "lon": 117.2485,
+      "timeUtc": "Thu, 26 Nov 2026 09:08:39 GMT",
       "mag": 5.5,
       "gdacsAlert": null,
       "pagerAlert": "green",
@@ -4133,7 +4131,7 @@
       "triageSeverity": "none",
       "suppressed": false,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl"
       ],
@@ -4167,7 +4165,7 @@
       "triageSeverity": "none",
       "suppressed": false,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr"
       ],
