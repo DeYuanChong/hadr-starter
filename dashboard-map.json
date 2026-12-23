@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:21:22.059Z",
+  "generatedAt": "2026-12-23T23:46:42.152Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -18,53 +18,17 @@
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "151 in-scope event(s)"
+      "detail": "152 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
-      "status": "live",
-      "detail": "live RSS"
+      "status": "fixture",
+      "detail": "live unavailable (HTTP 406 Not Acceptable); fixture"
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-23T12:44:38.759Z",
-    "changes": [
-      {
-        "kind": "deleted",
-        "storyId": "1104253",
-        "title": "Flood in Indonesia",
-        "hazardType": "FL",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "deleted",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl",
-        "title": "Philippines: Floods - Aug 2026",
-        "hazardType": "OTHER",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "deleted",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr",
-        "title": "Myanmar: Floods - Jul 2026",
-        "hazardType": "OTHER",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      },
-      {
-        "kind": "new",
-        "storyId": "1027462",
-        "title": "Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
-        "hazardType": "DR",
-        "detail": "new green-tier story"
-      },
-      {
-        "kind": "new",
-        "storyId": "1018545",
-        "title": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
-        "hazardType": "DR",
-        "detail": "new orange-tier story"
-      }
-    ]
+    "priorRunAt": "2026-12-23T19:21:22.059Z",
+    "changes": []
   },
   "stories": [
     {
@@ -89,7 +53,7 @@
       "triageSeverity": "green",
       "suppressed": false,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "1027462"
       ],
@@ -101,8 +65,8 @@
       ],
       "supplementary": [
         {
-          "title": "Myanmar: Floods - Jul 2026",
-          "url": "https://reliefweb.int/disaster/fl-2026-000141-mmr"
+          "title": "Myanmar: Floods - Jun 2026 (fixture)",
+          "url": "https://reliefweb.int/disaster/fl-2026-000104-mmr"
         }
       ],
       "imagery": {
@@ -134,7 +98,7 @@
       "triageSeverity": "orange",
       "suppressed": false,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "1018545"
       ],
@@ -144,25 +108,39 @@
           "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=25&eventtype=DR"
         }
       ],
-      "supplementary": [
-        {
-          "title": "Indonesia: Drought - Sep 2026",
-          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
-        },
-        {
-          "title": "Philippines: Floods - Aug 2026",
-          "url": "https://reliefweb.int/disaster/fl-2026-000169-phl"
-        },
-        {
-          "title": "Indonesia: Earthquake - Aug 2026",
-          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
-        }
-      ],
+      "supplementary": [],
       "imagery": {
         "imageDate": "2026-03-21",
         "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=104.999,10.746,110.999,16.746&t=2026-03-21",
         "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
       }
+    },
+    {
+      "id": "us7000u863",
+      "hazardType": "EQ",
+      "title": "38 km NNW of Padangsidempuan, Indonesia",
+      "countries": [],
+      "lat": 1.6982,
+      "lon": 99.1433,
+      "timeUtc": "Wed, 23 Dec 2026 17:13:14 GMT",
+      "mag": 4.4,
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "triageSeverity": "none",
+      "suppressed": true,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "us7000u863"
+      ],
+      "sources": [
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u863"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
     },
     {
       "id": "us7000u821",
@@ -259,7 +237,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u7v7"
       ],
@@ -286,7 +264,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u7tc"
       ],
@@ -1747,7 +1725,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "revised",
+      "state": "unchanged",
       "aliases": [
         "us6000uh1e"
       ],
@@ -2558,7 +2536,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000ugzx"
       ],
@@ -2585,7 +2563,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "new",
+      "state": "unchanged",
       "aliases": [
         "us6000ugzt"
       ],
