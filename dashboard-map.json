@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:38:55.069Z",
+  "generatedAt": "2026-12-25T09:34:01.150Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -18,7 +18,7 @@
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "138 in-scope event(s)"
+      "detail": "139 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,18 +27,52 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-24T22:13:22.907Z",
-    "changes": [
-      {
-        "kind": "deleted",
-        "storyId": "reliefweb:https://reliefweb.int/disaster/fl-2026-000104-mmr",
-        "title": "Myanmar: Floods - Jun 2026 (fixture)",
-        "hazardType": "OTHER",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      }
-    ]
+    "priorRunAt": "2026-12-25T02:38:55.069Z",
+    "changes": []
   },
   "stories": [
+    {
+      "id": "1104253",
+      "hazardType": "FL",
+      "title": "Flood in Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "lat": -7.3032,
+      "lon": 110.0044,
+      "timeUtc": "2026-10-24T01:00:00",
+      "mag": null,
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "triageSeverity": "green",
+      "suppressed": false,
+      "reconciled": false,
+      "state": "unchanged",
+      "aliases": [
+        "1104253"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=177&eventtype=FL"
+        }
+      ],
+      "supplementary": [
+        {
+          "title": "Indonesia: Drought - Sep 2026",
+          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
+        },
+        {
+          "title": "Indonesia: Earthquake - Aug 2026",
+          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
+        }
+      ],
+      "imagery": {
+        "imageDate": "2026-10-24",
+        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=109.2544,-8.0532,110.7544,-6.5532&t=2026-10-24",
+        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
+      }
+    },
     {
       "id": "us7000u8bk",
       "hazardType": "EQ",
@@ -143,46 +177,31 @@
       "imagery": null
     },
     {
-      "id": "1104253",
-      "hazardType": "FL",
-      "title": "Flood in Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "lat": -7.3032,
-      "lon": 110.0044,
-      "timeUtc": "2026-10-24T01:00:00",
-      "mag": null,
-      "gdacsAlert": "Green",
+      "id": "us7000u8fm",
+      "hazardType": "EQ",
+      "title": "117 km NNW of Hirara, Japan",
+      "countries": [],
+      "lat": 25.7479,
+      "lon": 124.7601,
+      "timeUtc": "Fri, 25 Dec 2026 08:26:37 GMT",
+      "mag": 4.4,
+      "gdacsAlert": null,
       "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": false,
+      "triageSeverity": "none",
+      "suppressed": true,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "new",
       "aliases": [
-        "1104253"
+        "us7000u8fm"
       ],
       "sources": [
         {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=152&eventtype=FL"
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fm"
         }
       ],
-      "supplementary": [
-        {
-          "title": "Indonesia: Drought - Sep 2026",
-          "url": "https://reliefweb.int/disaster/dr-2026-000178-idn"
-        },
-        {
-          "title": "Indonesia: Earthquake - Aug 2026",
-          "url": "https://reliefweb.int/disaster/eq-2026-000150-idn"
-        }
-      ],
-      "imagery": {
-        "imageDate": "2026-10-24",
-        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=109.2544,-8.0532,110.7544,-6.5532&t=2026-10-24",
-        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
-      }
+      "supplementary": [],
+      "imagery": null
     },
     {
       "id": "us7000u8bf",
@@ -2296,18 +2315,18 @@
     {
       "id": "us6000ufua",
       "hazardType": "EQ",
-      "title": "92 km NNW of Hirara, Japan",
+      "title": "98 km N of Tarama, Japan",
       "countries": [],
-      "lat": 25.5043,
-      "lon": 124.8054,
-      "timeUtc": "Sat, 05 Dec 2026 01:55:25 GMT",
-      "mag": 4.3,
+      "lat": 25.5546,
+      "lon": 124.651,
+      "timeUtc": "Sat, 05 Dec 2026 01:55:26 GMT",
+      "mag": 4.2,
       "gdacsAlert": null,
       "pagerAlert": null,
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "unchanged",
+      "state": "revised",
       "aliases": [
         "us6000ufua"
       ],
