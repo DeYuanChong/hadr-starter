@@ -1,21 +1,51 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-26T01:50:58.066Z",
+  "lastRunAt": "2026-12-26T07:51:55.446Z",
   "cursors": {
     "gdacs": {
-      "lastSuccessAt": "2026-12-26T01:50:58.066Z",
-      "watermark": "2026-12-25T23:56:43"
+      "lastSuccessAt": "2026-12-26T07:51:55.446Z",
+      "watermark": "2026-12-26T07:22:42"
     },
     "usgs": {
-      "lastSuccessAt": "2026-12-26T01:50:58.066Z",
-      "watermark": "2026-12-26T01:24:58.040Z"
+      "lastSuccessAt": "2026-12-26T07:51:55.446Z",
+      "watermark": "2026-12-26T04:27:48.040Z"
     },
     "reliefweb": {
-      "lastSuccessAt": "2026-12-26T01:50:58.066Z",
+      "lastSuccessAt": "2026-12-26T07:51:55.446Z",
       "watermark": null
     }
   },
   "stories": {
+    "1027462": {
+      "id": "1027462",
+      "aliases": [
+        "1027462"
+      ],
+      "hazardType": "DR",
+      "title": "Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
+      "tier": "green",
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "mag": null,
+      "countries": [
+        "Bangladesh",
+        "Bhutan",
+        "China",
+        "India",
+        "Myanmar",
+        "Nepal",
+        "Thailand"
+      ],
+      "feeds": [
+        "gdacs"
+      ],
+      "eventTimeMs": 1779321600000,
+      "hadSupplementary": true,
+      "everReported": true,
+      "state": "new",
+      "firstSeenAt": "2026-12-26T07:51:55.446Z",
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
+    },
     "1104253": {
       "id": "1104253",
       "aliases": [
@@ -38,7 +68,7 @@
       "everReported": true,
       "state": "unchanged",
       "firstSeenAt": "2026-12-24T10:58:21.243Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u8jv": {
       "id": "us7000u8jv",
@@ -63,9 +93,9 @@
       "eventTimeMs": 1798235543000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-26T01:50:58.066Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u8bk": {
       "id": "us7000u8bk",
@@ -92,7 +122,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-24T17:39:06.925Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u8bi": {
       "id": "us7000u8bi",
@@ -118,7 +148,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-24T17:39:06.925Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u890": {
       "id": "us7000u890",
@@ -144,7 +174,51 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-24T03:44:19.160Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
+    },
+    "us7000u8le": {
+      "id": "us7000u8le",
+      "aliases": [
+        "us7000u8le"
+      ],
+      "hazardType": "EQ",
+      "title": "50 km NNW of Yonakuni, Japan",
+      "tier": "none",
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "mag": 4.2,
+      "countries": [],
+      "feeds": [
+        "usgs"
+      ],
+      "eventTimeMs": 1798256809000,
+      "hadSupplementary": false,
+      "everReported": false,
+      "state": "new",
+      "firstSeenAt": "2026-12-26T07:51:55.446Z",
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
+    },
+    "us7000u8l8": {
+      "id": "us7000u8l8",
+      "aliases": [
+        "us7000u8l8"
+      ],
+      "hazardType": "EQ",
+      "title": "127 km NNE of Lospalos, Timor Leste",
+      "tier": "none",
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "mag": 4.1,
+      "countries": [],
+      "feeds": [
+        "usgs"
+      ],
+      "eventTimeMs": 1798253231000,
+      "hadSupplementary": false,
+      "everReported": false,
+      "state": "new",
+      "firstSeenAt": "2026-12-26T07:51:55.446Z",
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u8je": {
       "id": "us7000u8je",
@@ -166,7 +240,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-25T21:40:48.258Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u8fm": {
       "id": "us7000u8fm",
@@ -188,7 +262,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-25T09:34:01.150Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u8bf": {
       "id": "us7000u8bf",
@@ -210,7 +284,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-24T22:13:22.907Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u863": {
       "id": "us7000u863",
@@ -232,7 +306,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-23T23:46:42.152Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u821": {
       "id": "us7000u821",
@@ -254,7 +328,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-23T12:44:38.759Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u80r": {
       "id": "us7000u80r",
@@ -276,7 +350,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-23T05:49:36.867Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u7vv": {
       "id": "us7000u7vv",
@@ -298,7 +372,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-22T19:10:34.426Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u7v7": {
       "id": "us7000u7v7",
@@ -320,7 +394,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-22T11:59:57.591Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u7tc": {
       "id": "us7000u7tc",
@@ -342,7 +416,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-22T23:52:58.796Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u7nf": {
       "id": "us7000u7nf",
@@ -364,7 +438,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-21T23:39:34.314Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u7hy": {
       "id": "us7000u7hy",
@@ -386,7 +460,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-21T01:21:07.040Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u7e5": {
       "id": "us7000u7e5",
@@ -408,7 +482,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-20T14:46:47.930Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u7df": {
       "id": "us7000u7df",
@@ -430,7 +504,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-20T08:24:36.485Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u78j": {
       "id": "us7000u78j",
@@ -453,7 +527,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-19T06:57:04.534Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u789": {
       "id": "us7000u789",
@@ -475,7 +549,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-19T06:57:04.534Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u75j": {
       "id": "us7000u75j",
@@ -497,7 +571,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-19T17:35:02.329Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u757": {
       "id": "us7000u757",
@@ -519,7 +593,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-19T01:37:06.692Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u74t": {
       "id": "us7000u74t",
@@ -541,7 +615,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-18T18:50:55.475Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6yx": {
       "id": "us7000u6yx",
@@ -564,7 +638,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-18T14:06:37.060Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6xp": {
       "id": "us7000u6xp",
@@ -586,7 +660,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-18T07:20:59.361Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6uf": {
       "id": "us7000u6uf",
@@ -608,7 +682,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-17T18:42:51.378Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6td": {
       "id": "us7000u6td",
@@ -630,7 +704,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-17T18:42:51.378Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6t1": {
       "id": "us7000u6t1",
@@ -652,7 +726,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-17T18:42:51.378Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6iq": {
       "id": "us7000u6iq",
@@ -674,7 +748,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-16T18:51:44.405Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6gp": {
       "id": "us7000u6gp",
@@ -696,7 +770,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-16T07:58:43.128Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6fx": {
       "id": "us7000u6fx",
@@ -719,7 +793,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-16T07:58:43.128Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u7ww": {
       "id": "us7000u7ww",
@@ -741,7 +815,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-25T16:49:05.593Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6e5": {
       "id": "us7000u6e5",
@@ -763,7 +837,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-16T07:58:43.128Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6bu": {
       "id": "us7000u6bu",
@@ -785,7 +859,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-16T07:58:43.128Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6br": {
       "id": "us7000u6br",
@@ -807,7 +881,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-15T16:52:48.044Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6bq": {
       "id": "us7000u6bq",
@@ -829,7 +903,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-15T16:52:48.044Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u69t": {
       "id": "us7000u69t",
@@ -851,7 +925,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-15T16:52:48.044Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u694": {
       "id": "us7000u694",
@@ -873,7 +947,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-15T16:52:48.044Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u693": {
       "id": "us7000u693",
@@ -895,7 +969,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-15T16:52:48.044Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u7mw": {
       "id": "us7000u7mw",
@@ -917,7 +991,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-23T05:49:36.867Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u642": {
       "id": "us7000u642",
@@ -939,7 +1013,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-14T23:19:31.550Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u63h": {
       "id": "us7000u63h",
@@ -961,7 +1035,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-14T23:19:31.550Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u62h": {
       "id": "us7000u62h",
@@ -983,7 +1057,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-14T05:34:47.555Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u61x": {
       "id": "us7000u61x",
@@ -1005,7 +1079,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-14T05:34:47.555Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u60h": {
       "id": "us7000u60h",
@@ -1027,7 +1101,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-13T14:58:14.788Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5yi": {
       "id": "us7000u5yi",
@@ -1049,7 +1123,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-13T14:58:14.788Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5y4": {
       "id": "us7000u5y4",
@@ -1071,7 +1145,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-14T05:34:47.555Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5wd": {
       "id": "us7000u5wd",
@@ -1093,7 +1167,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-13T01:29:25.023Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5vq": {
       "id": "us7000u5vq",
@@ -1115,7 +1189,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-13T01:29:25.023Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5ua": {
       "id": "us7000u5ua",
@@ -1137,7 +1211,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-13T01:29:25.023Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5u2": {
       "id": "us7000u5u2",
@@ -1159,7 +1233,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-13T01:29:25.023Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5tm": {
       "id": "us7000u5tm",
@@ -1181,7 +1255,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-13T01:29:25.023Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5sj": {
       "id": "us7000u5sj",
@@ -1203,7 +1277,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-12T09:24:09.553Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5s0": {
       "id": "us7000u5s0",
@@ -1225,7 +1299,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-12T09:24:09.553Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u730": {
       "id": "us7000u730",
@@ -1247,7 +1321,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-19T23:26:08.177Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5m4": {
       "id": "us7000u5m4",
@@ -1269,7 +1343,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-11T17:59:10.953Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5je": {
       "id": "us7000u5je",
@@ -1291,7 +1365,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-11T17:59:10.953Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uhhj": {
       "id": "us6000uhhj",
@@ -1313,7 +1387,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-11T01:56:53.529Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6v9": {
       "id": "us7000u6v9",
@@ -1335,7 +1409,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-21T23:39:34.314Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6v0": {
       "id": "us7000u6v0",
@@ -1357,7 +1431,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-20T08:24:36.485Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uheb": {
       "id": "us6000uheb",
@@ -1379,7 +1453,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-15T16:52:48.044Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uhb3": {
       "id": "us6000uhb3",
@@ -1401,7 +1475,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-09T19:22:44.100Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uhau": {
       "id": "us6000uhau",
@@ -1423,7 +1497,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-09T19:22:44.100Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uh7f": {
       "id": "us6000uh7f",
@@ -1445,7 +1519,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-09T19:22:44.100Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uh77": {
       "id": "us6000uh77",
@@ -1467,7 +1541,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-09T19:22:44.100Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uh70": {
       "id": "us6000uh70",
@@ -1489,7 +1563,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-09T19:22:44.100Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6dd": {
       "id": "us7000u6dd",
@@ -1511,7 +1585,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-16T07:58:43.128Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u6db": {
       "id": "us7000u6db",
@@ -1533,7 +1607,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-16T07:58:43.128Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uh1e": {
       "id": "us6000uh1e",
@@ -1555,7 +1629,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-08T20:56:29.635Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ugxw": {
       "id": "us6000ugxw",
@@ -1577,7 +1651,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-08T08:40:06.301Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ugww": {
       "id": "us6000ugww",
@@ -1599,7 +1673,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-08T08:40:06.301Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u656": {
       "id": "us7000u656",
@@ -1621,7 +1695,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-22T19:10:34.426Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ug9i": {
       "id": "us6000ug9i",
@@ -1643,7 +1717,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-07T23:45:48.242Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ug8f": {
       "id": "us6000ug8f",
@@ -1665,7 +1739,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-07T09:56:21.005Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u64t": {
       "id": "us7000u64t",
@@ -1687,7 +1761,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-14T23:19:31.550Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ug6b": {
       "id": "us6000ug6b",
@@ -1709,7 +1783,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-07T01:17:12.109Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ug4r": {
       "id": "us6000ug4r",
@@ -1731,7 +1805,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-06T19:12:22.824Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us7000u5nr": {
       "id": "us7000u5nr",
@@ -1753,7 +1827,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-19T23:26:08.177Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ug40": {
       "id": "us6000ug40",
@@ -1775,7 +1849,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-06T19:12:22.824Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ug2p": {
       "id": "us6000ug2p",
@@ -1797,7 +1871,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-06T10:58:02.314Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ug1q": {
       "id": "us6000ug1q",
@@ -1819,7 +1893,29 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-06T10:58:02.314Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
+    },
+    "us7000u5n1": {
+      "id": "us7000u5n1",
+      "aliases": [
+        "us7000u5n1"
+      ],
+      "hazardType": "EQ",
+      "title": "45 km NNE of Namuac, Philippines",
+      "tier": "none",
+      "gdacsAlert": null,
+      "pagerAlert": null,
+      "mag": 4.4,
+      "countries": [],
+      "feeds": [
+        "usgs"
+      ],
+      "eventTimeMs": 1796520744000,
+      "hadSupplementary": false,
+      "everReported": false,
+      "state": "new",
+      "firstSeenAt": "2026-12-26T07:51:55.446Z",
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ug0b": {
       "id": "us6000ug0b",
@@ -1841,7 +1937,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-06T10:58:02.314Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ug08": {
       "id": "us6000ug08",
@@ -1863,7 +1959,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-06T10:58:02.314Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufx6": {
       "id": "us6000ufx6",
@@ -1885,7 +1981,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-05T21:37:14.845Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufwh": {
       "id": "us6000ufwh",
@@ -1907,7 +2003,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-12T09:24:09.553Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufvv": {
       "id": "us6000ufvv",
@@ -1927,9 +2023,9 @@
       "eventTimeMs": 1796443217000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-26T01:50:58.066Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufuw": {
       "id": "us6000ufuw",
@@ -1951,7 +2047,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-05T04:41:17.116Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufuh": {
       "id": "us6000ufuh",
@@ -1971,9 +2067,9 @@
       "eventTimeMs": 1796438069000,
       "hadSupplementary": false,
       "everReported": false,
-      "state": "new",
+      "state": "unchanged",
       "firstSeenAt": "2026-12-26T01:50:58.066Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufua": {
       "id": "us6000ufua",
@@ -1995,7 +2091,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-05T04:41:17.116Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufsb": {
       "id": "us6000ufsb",
@@ -2017,7 +2113,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-06T10:58:02.314Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufq1": {
       "id": "us6000ufq1",
@@ -2039,7 +2135,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-04T23:29:10.466Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufaj": {
       "id": "us6000ufaj",
@@ -2061,7 +2157,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-03T11:59:10.562Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uh9n": {
       "id": "us6000uh9n",
@@ -2083,7 +2179,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-11T01:56:53.529Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uf62": {
       "id": "us6000uf62",
@@ -2106,7 +2202,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-03T11:59:10.562Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uf3p": {
       "id": "us6000uf3p",
@@ -2128,7 +2224,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-03T11:59:10.562Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uf1n": {
       "id": "us6000uf1n",
@@ -2150,7 +2246,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-03T11:59:10.562Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uf0z": {
       "id": "us6000uf0z",
@@ -2172,7 +2268,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-03T11:59:10.562Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uh85": {
       "id": "us6000uh85",
@@ -2194,7 +2290,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-23T05:49:36.867Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uezb": {
       "id": "us6000uezb",
@@ -2216,7 +2312,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-03T11:59:10.562Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uexn": {
       "id": "us6000uexn",
@@ -2238,7 +2334,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-02T09:30:13.682Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ugzx": {
       "id": "us6000ugzx",
@@ -2260,7 +2356,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-23T19:21:22.059Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ugzt": {
       "id": "us6000ugzt",
@@ -2282,7 +2378,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-23T19:21:22.059Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ugzr": {
       "id": "us6000ugzr",
@@ -2304,7 +2400,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-22T23:52:58.796Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uetj": {
       "id": "us6000uetj",
@@ -2326,7 +2422,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-02T09:30:13.682Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ues2": {
       "id": "us6000ues2",
@@ -2348,7 +2444,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-01T11:42:04.461Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ugsa": {
       "id": "us6000ugsa",
@@ -2370,7 +2466,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-20T18:55:07.285Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ugr9": {
       "id": "us6000ugr9",
@@ -2392,7 +2488,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-12T09:24:09.553Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ugr6": {
       "id": "us6000ugr6",
@@ -2414,7 +2510,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-07T23:45:48.242Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufpg": {
       "id": "us6000ufpg",
@@ -2436,7 +2532,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-19T20:29:47.208Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufph": {
       "id": "us6000ufph",
@@ -2458,7 +2554,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-19T20:29:47.208Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufpd": {
       "id": "us6000ufpd",
@@ -2480,7 +2576,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-14T23:19:31.550Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000uebr": {
       "id": "us6000uebr",
@@ -2502,7 +2598,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T18:44:52.051Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ueb2": {
       "id": "us6000ueb2",
@@ -2524,7 +2620,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T18:44:52.051Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue9f": {
       "id": "us6000ue9f",
@@ -2546,7 +2642,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T10:11:16.391Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue97": {
       "id": "us6000ue97",
@@ -2568,7 +2664,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T10:11:16.391Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufp0": {
       "id": "us6000ufp0",
@@ -2590,7 +2686,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-12T09:24:09.553Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue8i": {
       "id": "us6000ue8i",
@@ -2612,7 +2708,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue8e": {
       "id": "us6000ue8e",
@@ -2634,7 +2730,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue77": {
       "id": "us6000ue77",
@@ -2656,7 +2752,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue76": {
       "id": "us6000ue76",
@@ -2678,7 +2774,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue72": {
       "id": "us6000ue72",
@@ -2700,7 +2796,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-29T01:58:11.057Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue6v": {
       "id": "us6000ue6v",
@@ -2722,7 +2818,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T21:02:43.902Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue3f": {
       "id": "us6000ue3f",
@@ -2744,7 +2840,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T13:16:37.648Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue2z": {
       "id": "us6000ue2z",
@@ -2766,7 +2862,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T13:16:37.648Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufmh": {
       "id": "us6000ufmh",
@@ -2788,7 +2884,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-12T09:24:09.553Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue1d": {
       "id": "us6000ue1d",
@@ -2810,7 +2906,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T04:18:49.932Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue1b": {
       "id": "us6000ue1b",
@@ -2832,7 +2928,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T04:18:49.932Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ue0r": {
       "id": "us6000ue0r",
@@ -2854,7 +2950,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-28T04:18:49.932Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufcp": {
       "id": "us6000ufcp",
@@ -2876,7 +2972,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-22T19:10:34.426Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufcm": {
       "id": "us6000ufcm",
@@ -2898,7 +2994,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-22T19:10:34.426Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufcg": {
       "id": "us6000ufcg",
@@ -2920,7 +3016,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-13T01:29:25.023Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000udwp": {
       "id": "us6000udwp",
@@ -2942,7 +3038,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-27T22:38:05.845Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000udu6": {
       "id": "us6000udu6",
@@ -2964,7 +3060,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-27T13:59:20.946Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufc2": {
       "id": "us6000ufc2",
@@ -2986,7 +3082,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-21T07:25:05.336Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000ufd4": {
       "id": "us6000ufd4",
@@ -3008,7 +3104,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-12-11T01:56:53.529Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000udqa": {
       "id": "us6000udqa",
@@ -3030,7 +3126,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-26T21:59:30.658Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000udnc": {
       "id": "us6000udnc",
@@ -3052,7 +3148,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-27T22:38:05.845Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000udm8": {
       "id": "us6000udm8",
@@ -3075,7 +3171,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-26T12:51:25.757Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "us6000udm5": {
       "id": "us6000udm5",
@@ -3097,7 +3193,7 @@
       "everReported": false,
       "state": "unchanged",
       "firstSeenAt": "2026-11-26T12:51:25.757Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl": {
       "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000169-phl",
@@ -3121,7 +3217,7 @@
       "everReported": true,
       "state": "unchanged",
       "firstSeenAt": "2026-12-24T10:58:21.243Z",
-      "lastSeenAt": "2026-12-26T01:50:58.066Z"
+      "lastSeenAt": "2026-12-26T07:51:55.446Z"
     },
     "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr": {
       "id": "reliefweb:https://reliefweb.int/disaster/fl-2026-000141-mmr",
@@ -3143,7 +3239,7 @@
       "eventTimeMs": null,
       "hadSupplementary": true,
       "everReported": true,
-      "state": "unchanged",
+      "state": "deleted",
       "firstSeenAt": "2026-12-24T10:58:21.243Z",
       "lastSeenAt": "2026-12-26T01:50:58.066Z"
     }
