@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:56:37.661Z",
+  "generatedAt": "2026-12-31T03:37:45.224Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -13,12 +13,12 @@
     {
       "feed": "gdacs",
       "status": "live",
-      "detail": "4 in-scope record(s)"
+      "detail": "5 in-scope record(s)"
     },
     {
       "feed": "usgs",
       "status": "live",
-      "detail": "129 in-scope event(s)"
+      "detail": "126 in-scope event(s)"
     },
     {
       "feed": "reliefweb",
@@ -27,18 +27,47 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2026-12-30T17:36:55.497Z",
-    "changes": [
-      {
-        "kind": "deleted",
-        "storyId": "1027462",
-        "title": "Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
-        "hazardType": "DR",
-        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
-      }
-    ]
+    "priorRunAt": "2026-12-30T22:56:37.661Z",
+    "changes": []
   },
   "stories": [
+    {
+      "id": "us7000u9hv",
+      "hazardType": "EQ",
+      "title": "Earthquake in South Of Java, Indonesia",
+      "countries": [
+        "South Of Java",
+        "Indonesia"
+      ],
+      "lat": -9.4194,
+      "lon": 111.8264,
+      "timeUtc": "Thu, 31 Dec 2026 02:17:00 GMT",
+      "mag": 6,
+      "gdacsAlert": "Green",
+      "pagerAlert": "green",
+      "triageSeverity": "green",
+      "suppressed": true,
+      "reconciled": true,
+      "state": "new",
+      "aliases": [
+        "us7000u9hv",
+        "usauto7000u9hv",
+        "attqw10b",
+        "1585305"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1585305&episodeid=1755486&eventtype=EQ"
+        },
+        {
+          "feed": "usgs",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
     {
       "id": "us7000u9d9",
       "hazardType": "EQ",
@@ -3501,114 +3530,6 @@
         {
           "feed": "usgs",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000ugsa",
-      "hazardType": "EQ",
-      "title": "109 km NE of Agats, Indonesia",
-      "countries": [],
-      "lat": -4.8285,
-      "lon": 138.816,
-      "timeUtc": "Mon, 30 Nov 2026 17:09:59 GMT",
-      "mag": 4.2,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ugsa"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugsa"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000ugrm",
-      "hazardType": "EQ",
-      "title": "19 km SW of Bowangshan, China",
-      "countries": [],
-      "lat": 28.2023,
-      "lon": 104.89,
-      "timeUtc": "Mon, 30 Nov 2026 05:19:30 GMT",
-      "mag": 4.4,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ugrm"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugrm"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000ugr9",
-      "hazardType": "EQ",
-      "title": "186 km NW of Tobelo, Indonesia",
-      "countries": [],
-      "lat": 2.728,
-      "lon": 126.6583,
-      "timeUtc": "Mon, 30 Nov 2026 02:49:41 GMT",
-      "mag": 4.7,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ugr9"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugr9"
-        }
-      ],
-      "supplementary": [],
-      "imagery": null
-    },
-    {
-      "id": "us6000ugr6",
-      "hazardType": "EQ",
-      "title": "63 km ENE of Santa Maria, Philippines",
-      "countries": [],
-      "lat": 8.1067,
-      "lon": 127.0083,
-      "timeUtc": "Mon, 30 Nov 2026 00:51:35 GMT",
-      "mag": 4.4,
-      "gdacsAlert": null,
-      "pagerAlert": null,
-      "triageSeverity": "none",
-      "suppressed": true,
-      "reconciled": false,
-      "state": "unchanged",
-      "aliases": [
-        "us6000ugr6"
-      ],
-      "sources": [
-        {
-          "feed": "usgs",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugr6"
         }
       ],
       "supplementary": [],
