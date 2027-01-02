@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:39:28.930Z",
+  "generatedAt": "2027-01-02T16:39:24.997Z",
   "scope": {
     "countries": "ASEAN-10 + Timor-Leste",
     "boundingBox": {
@@ -27,18 +27,54 @@
     }
   ],
   "sinceYesterday": {
-    "priorRunAt": "2027-01-02T02:44:17.500Z",
+    "priorRunAt": "2027-01-02T09:39:28.930Z",
     "changes": [
       {
-        "kind": "new",
+        "kind": "deleted",
         "storyId": "1027462",
         "title": "Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
         "hazardType": "DR",
+        "detail": "no longer listed as current by its source feed — treat as withdrawn/resolved"
+      },
+      {
+        "kind": "new",
+        "storyId": "1034847",
+        "title": "Forest fires in Cambodia",
+        "hazardType": "WF",
         "detail": "new green-tier story"
       }
     ]
   },
   "stories": [
+    {
+      "id": "1034847",
+      "hazardType": "WF",
+      "title": "Forest fires in Cambodia",
+      "countries": [
+        "Cambodia"
+      ],
+      "lat": 13.0482,
+      "lon": 106.6292,
+      "timeUtc": "2026-12-21T00:00:00",
+      "mag": null,
+      "gdacsAlert": "Green",
+      "pagerAlert": null,
+      "triageSeverity": "green",
+      "suppressed": false,
+      "reconciled": false,
+      "state": "new",
+      "aliases": [
+        "1034847"
+      ],
+      "sources": [
+        {
+          "feed": "gdacs",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1034847&episodeid=1&eventtype=WF"
+        }
+      ],
+      "supplementary": [],
+      "imagery": null
+    },
     {
       "id": "us7000u9qv",
       "hazardType": "EQ",
@@ -187,45 +223,6 @@
       }
     },
     {
-      "id": "1027462",
-      "hazardType": "DR",
-      "title": "Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
-      "countries": [
-        "Bangladesh",
-        "Bhutan",
-        "China",
-        "India",
-        "Myanmar",
-        "Nepal",
-        "Thailand"
-      ],
-      "lat": 26.046,
-      "lon": 97.337,
-      "timeUtc": "2026-05-21T00:00:00",
-      "mag": null,
-      "gdacsAlert": "Green",
-      "pagerAlert": null,
-      "triageSeverity": "green",
-      "suppressed": false,
-      "reconciled": false,
-      "state": "new",
-      "aliases": [
-        "1027462"
-      ],
-      "sources": [
-        {
-          "feed": "gdacs",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR"
-        }
-      ],
-      "supplementary": [],
-      "imagery": {
-        "imageDate": "2026-05-21",
-        "worldviewUrl": "https://worldview.earthdata.nasa.gov/?v=94.337,23.046,100.337,29.046&t=2026-05-21",
-        "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor"
-      }
-    },
-    {
       "id": "us7000u9tz",
       "hazardType": "EQ",
       "title": "19 km NNE of Nanxi, China",
@@ -293,7 +290,7 @@
       "triageSeverity": "none",
       "suppressed": true,
       "reconciled": false,
-      "state": "de-escalated",
+      "state": "unchanged",
       "aliases": [
         "us7000u9d9"
       ],
